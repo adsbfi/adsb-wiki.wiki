@@ -40,7 +40,8 @@ Specifying DVB-T will interfere with the decoder you already installed.
 
 In case one of the feed clients (RB24, FR24) screws with your decoder, use the Automatic install script for the decoder again, it usually fixes your configuration for you.
 
-You already have a decoder, so disregard the `apt-get install dump1090-fa`, `apt-get install piaware` is sufficient.
+You already have a decoder, so DON'T install dump1090-fa(`apt-get install dump1090-fa`).
+If you want to install FA, `apt-get install piaware` is sufficient after installing the repository.deb as described in their how-to.
 
 If you have a key issue with the FR24 script, use these commands:
 ```
