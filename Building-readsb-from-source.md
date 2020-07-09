@@ -93,7 +93,7 @@ cd /tmp
 rm /tmp/readsb -rf
 git clone --depth 1 https://github.com/wiedehopf/readsb.git -b dev
 cd readsb
-make -j3 HISTORY=yes
+make -j3 HISTORY=yes RTLSDR=yes
 sudo rm /usr/bin/readsb
 sudo cp readsb /usr/bin/readsb
 sudo systemctl restart readsb
