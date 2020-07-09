@@ -83,3 +83,18 @@ rm -f ../readsb_*.deb
 dpkg-buildpackage -b --build-profiles=rtlsdr --no-sign
 sudo dpkg -i ../readsb_*.deb
 ```
+
+
+## replacing the binary with my experimental version:
+
+```
+sudo apt install zlib1g-dev zlib1g
+cd /tmp
+rm /tmp/readsb -rf
+git clone --depth 1 https://github.com/wiedehopf/readsb.git -b dev
+cd readsb
+make -j3 HISTORY=yes
+sudo rm /usr/bin/readsb
+sudo cp readsb /usr/bin/readsb
+sudo systemctl restart readsb
+```
