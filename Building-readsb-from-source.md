@@ -98,3 +98,18 @@ sudo rm /usr/bin/readsb
 sudo cp readsb /usr/bin/readsb
 sudo systemctl restart readsb
 ```
+
+
+## alpha alpha
+
+```
+sudo apt install -y zlib1g-dev zlib1g librtlsdr-dev librtlsdr0 git build-essential libusb-1.0-0-dev libncurses5-dev
+cd /tmp
+rm /tmp/readsb -rf
+git clone --depth 1 https://github.com/wiedehopf/readsb.git --single-branch -b sid
+cd readsb
+make RTLSDR=yes
+sudo mv /usr/bin/readsb /tmp/oldbin
+sudo cp readsb /usr/bin/readsb
+sudo systemctl restart readsb
+```
