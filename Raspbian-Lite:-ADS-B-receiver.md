@@ -45,9 +45,9 @@ If you want to install FA, `apt-get install piaware` is sufficient after install
 
 If you have a key issue with the FR24 script, use these commands:
 ```
-rm dung.deb
-wget -O dung.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.25-3_armhf.deb
-sudo dpkg -i dung.deb
+rm fr24.deb
+wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.25-3_armhf.deb
+sudo dpkg -i fr24.deb
 sudo fr24feed --signup
 sudo systemctl restart fr24feed
 ```
