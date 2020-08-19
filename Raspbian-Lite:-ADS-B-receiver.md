@@ -35,6 +35,8 @@ https://github.com/wiedehopf/graphs1090#graphs1090
 
 ### Other feed clients
 
+If you want to feed other sites, the following contains some hints.
+
 When asked, specify a network Beast receiver IP 127.0.0.1 port 30005 (beast protocol).
 Specifying DVB-T will interfere with the decoder you already installed.
 
@@ -42,6 +44,8 @@ In case one of the feed clients (RB24, FR24) screws with your decoder, use the A
 
 You already have a decoder, so DON'T install dump1090-fa(`apt-get install dump1090-fa`).
 If you want to install the flightaware feed client, `apt-get install piaware` is sufficient after installing the repository.deb as described in their how-to.
+
+The planefinder feed client usually doesn't interfere, same as always: don't install an extra dump1090, you already have a decoder.
 
 If you have a key issue with the FR24 script, use these commands:
 ```
