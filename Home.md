@@ -12,26 +12,12 @@ Welcome to adsb-wiki!
 
 * [[Optimizing gain]]
 
-* [[Installing dump1090-fa]]
-
-* [[Automatic gain optimization for dump1090-fa]]
-
-* [[Automatic installation for dump1090-fa]]
-
-* [Retro interface for dump1090-fa](https://github.com/wiedehopf/dump1090-retro-html#dump1090-retro-html)
-
-* [[Bundle install for dump1090fa]]
-
-* [[RSSI Signal Strength column for dump1090 fa webinterface]]
-
 * [[Useful items for purchase]]
 
 * [[Testing rtl-sdr USB receivers / DVB-T sticks]]
 
-* [[systemd service for mlat-client]]
+* https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
 
-* [[Odroid N2 and feeding]]
+* https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
 
-* [[Building piaware from source]]
-
-* [[Building dump1090-fa from source]]
+* See the sidebar on the right sid for other stuff
