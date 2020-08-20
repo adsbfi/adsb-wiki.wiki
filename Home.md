@@ -2,6 +2,8 @@ Welcome to adsb-wiki!
 
 * [[wiedehopf's projects]]
 
+* [[Raspbian-Lite:-ADS-B-receiver]]
+
 * [[Debug commands]]
 
 * [[RTL Bias Tee]]
