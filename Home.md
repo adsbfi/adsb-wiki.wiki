@@ -16,7 +16,7 @@ Welcome to adsb-wiki!
 
 * [[Testing rtl-sdr USB receivers / DVB-T sticks]]
 
-* [Building-readsb-from-source](https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb)
+* [Automatic-installation-for-readsb](https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb)
 
 * [[Building-readsb-from-source]]
 
