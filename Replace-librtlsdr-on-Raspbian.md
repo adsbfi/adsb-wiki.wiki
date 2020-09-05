@@ -1,8 +1,10 @@
 ### compiling the library yourself:
 ```
+sudo apt update
+sudo apt install cmake git build-essential libusb-1.0-0-dev
 cd /tmp
 sudo rm /tmp/rtl-sdr -rf
-git clone https://github.com/osmocom/rtl-sdr.git
+git clone --depth=1 https://github.com/osmocom/rtl-sdr.git
 cd rtl-sdr
 mkdir build
 cd build
