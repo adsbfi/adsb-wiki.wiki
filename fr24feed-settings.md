@@ -38,10 +38,11 @@ sudo systemctl restart fr24feed
 #### for people reading this after everything has already stopped working:
 
 If your setup has already stopped working you can try these steps to get it going again:
-https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa
-Or run one of these scripts
-https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
-https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
+- https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump1090-fa
+
+Or run one of these scripts:
+- https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
+- https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 
 ## Enabling sensible logging for fr24feed
 
