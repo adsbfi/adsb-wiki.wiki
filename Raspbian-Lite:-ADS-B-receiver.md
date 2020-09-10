@@ -47,11 +47,25 @@ If you want to install the flightaware feed client, `apt-get install piaware` is
 
 The planefinder feed client usually doesn't interfere, same as always: don't install an extra dump1090, you already have a decoder.
 
-If you have a key issue with the FR24 script, use these commands:
+I'd recommend installing fr24 like this without using their debian package:
 ```
-rm fr24.deb
+sudo apt update
+sudo apt install -y perl wget
+sudo rm /tmp/fr24 -rf
+mkdir /tmp/fr24
+cd /tmp
 wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.25-3_armhf.deb
-sudo dpkg -i fr24.deb
+dpkg -x fr24.deb fr24
+sudo cp fr24/usr/bin/fr24feed* /usr/bin
+sudo wget -O /etc/systemd/system/fr24feed.service https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/fr24feed.service
+sudo systemctl enable fr24feed
+
 sudo fr24feed --signup
 sudo systemctl restart fr24feed
+```
+Rerun the last 2 lines to reconfigure fr24feed.
+
+If you would like to stop feeding fr24, just disable the service as nothing is really installed in the typical sense (deleting the files isn't necessary)
+```
+sudo systemctl disable --now fr24feed
 ```
