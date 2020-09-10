@@ -47,6 +47,8 @@ If you want to install the flightaware feed client, `apt-get install piaware` is
 
 The planefinder feed client usually doesn't interfere, same as always: don't install an extra dump1090, you already have a decoder.
 
+#### fr24 hints
+
 I'd recommend installing fr24 like this without using their debian package:
 ```
 sudo apt update
@@ -63,7 +65,28 @@ sudo systemctl enable fr24feed
 sudo fr24feed --signup
 sudo systemctl restart fr24feed
 ```
+Choose settings as follows:
+```
+Would you like to use autoconfig (*yes*/no)$:
+yes
+
+Select logfile mode (0-2)$:
+0
+
+```
 Rerun the last 2 lines to reconfigure fr24feed.
+
+If you have issues, use beast-tcp instead of avr-tcp as this tends to be more reliable (don't ask me why):
+```
+sudo sed -i -e 's/receiver=.*/receiver="beast-tcp"\r/' -e 's/host=.*/host="127.0.0.1:30005"\r/' -e 's/bs=.*/bs="no"\r/' -e 's/raw=.*/raw="no"\r/' /etc/fr24feed.ini
+sudo systemctl restart fr24feed
+```
+
+Check status / logs:
+```
+sudo fr24feed-status
+sudo journalctl -u fr24feed --no-pager
+```
 
 If you would like to stop feeding fr24, just disable the service as nothing is really installed in the typical sense (deleting the files isn't necessary)
 ```
