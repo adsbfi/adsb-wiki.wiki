@@ -22,32 +22,33 @@ Choose one:
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 
-Get an extra interface (will require readsb or dump1090-fa to be already installed):
+### Nice webinterface (will require readsb or dump1090-fa to be already installed, optional but you really want this):
 https://github.com/wiedehopf/tar1090#tar1090
 
-### Feed adsbexchange
+### Feed adsbexchange (optional)
 
 https://github.com/adsbxchange/adsb-exchange#obtaining-and-using-the-scripts
 
-### Get some proper statistics
+### Get some proper statistics (optional)
 
 https://github.com/wiedehopf/graphs1090#graphs1090
 
-### Other feed clients
-
-If you want to feed other sites, the following contains some hints.
+### Other feed clients 
 
 When asked, specify a network Beast receiver IP 127.0.0.1 port 30005 (beast protocol).
 Specifying DVB-T will interfere with the decoder you already installed.
 
 In case one of the feed clients (RB24, FR24) screws with your decoder, use the Automatic install script for the decoder again, it usually fixes your configuration for you.
 
-You already have a decoder, so DON'T install dump1090-fa(`apt-get install dump1090-fa`).
-If you want to install the flightaware feed client, `apt-get install piaware` is sufficient after installing the repository.deb as described in their how-to.
-
 The planefinder feed client usually doesn't interfere, same as always: don't install an extra dump1090, you already have a decoder.
 
-#### fr24 hints
+#### Feed Flightaware (optional)
+
+https://flightaware.com/adsb/piaware/install
+Don't install dump1090-fa / dump978-fa, you already have a decoder.
+(for a dual 1090 / 978 system you should look at another resource that describes that)
+
+#### Feed FR24 (optional)
 
 I'd recommend installing fr24 like this without using their debian package:
 ```
