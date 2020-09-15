@@ -46,7 +46,9 @@ The planefinder feed client usually doesn't interfere, same as always: don't ins
 
 https://flightaware.com/adsb/piaware/install
 Don't install dump1090-fa / dump978-fa, you already have a decoder.
-(for a dual 1090 / 978 system you should look at another resource that describes that)
+
+#### 978 stuff
+For a dual 1090 / 978 system add this stuff: https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump978-fa-and-feeding-adsbexchange-with-UAT-traffic
 
 #### Feed FR24 (optional)
 
