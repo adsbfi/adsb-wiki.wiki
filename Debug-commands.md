@@ -12,6 +12,11 @@ The correct symbol may not be on your keyboard, in that case you can copy the li
 
 \`\`\`
 
+### Restarting a service (lighttpd is uses as an example, just replace that with the service you want to restart0
+```
+sudo systemctl restart lighttpd
+```
+
 
 ### Lighttpd
 
