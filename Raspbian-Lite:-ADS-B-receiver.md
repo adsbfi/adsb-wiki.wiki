@@ -80,9 +80,9 @@ Select logfile mode (0-2)$:
 ```
 Rerun the last 2 lines to reconfigure fr24feed.
 
-If you have issues, use beast-tcp instead of avr-tcp as this tends to be more reliable (don't ask me why):
+For more stable operation i'd recommend beast-tcp instead of avr-tcp (don't ask me why this is more reliable):
 ```
-sudo sed -i -e 's/receiver=.*/receiver="beast-tcp"\r/' -e 's/host=.*/host="127.0.0.1:30005"\r/' -e 's/bs=.*/bs="no"\r/' -e 's/raw=.*/raw="no"\r/' /etc/fr24feed.ini
+sudo sed -i -e 's/receiver=.*/receiver="beast-tcp"\r/' -e 's/host=.*/host="127.0.0.1:30005"\r/' /etc/fr24feed.ini
 sudo systemctl restart fr24feed
 ```
 
