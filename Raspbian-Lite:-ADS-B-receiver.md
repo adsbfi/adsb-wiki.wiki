@@ -27,7 +27,12 @@ https://github.com/wiedehopf/tar1090#tar1090
 
 ### Feed adsbexchange (optional)
 
-https://github.com/adsbxchange/adsb-exchange#obtaining-and-using-the-scripts
+```
+curl -o /tmp/feed.sh https://raw.githubusercontent.com/adsbxchange/adsb-exchange/master/install.sh
+sudo bash /tmp/feed.sh
+```
+
+See also: https://github.com/adsbxchange/adsb-exchange#obtaining-and-using-the-scripts
 
 ### Get some proper statistics (optional)
 
@@ -44,8 +49,16 @@ The planefinder feed client usually doesn't interfere, same as always: don't ins
 
 #### Feed Flightaware (optional)
 
-https://flightaware.com/adsb/piaware/install
-Don't install dump1090-fa / dump978-fa, you already have a decoder.
+```
+wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_3.8.1_all.deb
+sudo dpkg -i /tmp/piaware-repo.deb
+sudo apt update
+sudo apt install piaware
+```
+
+Once you are receiving aircraft on your local map for a couple of minutes, you can link it to your account if you're into that: https://flightaware.com/adsb/piaware/claim
+
+See also: https://flightaware.com/adsb/piaware/install
 
 #### 978 stuff
 For a dual 1090 / 978 system add this stuff: https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump978-fa-and-feeding-adsbexchange-with-UAT-traffic
