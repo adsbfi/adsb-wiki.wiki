@@ -69,6 +69,7 @@ I'd recommend installing fr24 like this without using their debian package:
 ```
 sudo apt update
 sudo apt install -y perl wget
+sudo apt remove -y fr24feed
 sudo rm /tmp/fr24 -rf
 mkdir /tmp/fr24
 cd /tmp
