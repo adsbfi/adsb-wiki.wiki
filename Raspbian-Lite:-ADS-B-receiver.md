@@ -21,6 +21,7 @@ Otherwise enable / use SSH afterwards in raspi-config.
 Choose one:
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
+- somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
 
 ### Nice webinterface (will require readsb or dump1090-fa to be already installed, optional but you really want this):
 https://github.com/wiedehopf/tar1090#tar1090
