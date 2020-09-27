@@ -65,7 +65,9 @@ For a dual 1090 / 978 system add this stuff: https://github.com/wiedehopf/adsb-w
 
 #### Feed FR24 (optional)
 
-I'd recommend installing fr24 like this without using their debian package:
+I'd recommend installing fr24 like this without using their debian package.
+If you have issues with the most recent version, use the wget line for the slightly older version.
+
 ```
 sudo apt update
 sudo apt install -y perl wget
@@ -73,7 +75,12 @@ sudo apt remove -y fr24feed
 sudo rm /tmp/fr24 -rf
 mkdir /tmp/fr24
 cd /tmp
+
+# current version:
 wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.26-5_armhf.deb
+# or slightly older version if you have issues with the current one:
+wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.25-3_armhf.deb
+
 dpkg -x fr24.deb fr24
 sudo rm /usr/bin/fr24feed
 sudo cp fr24/usr/bin/fr24feed* /usr/bin
