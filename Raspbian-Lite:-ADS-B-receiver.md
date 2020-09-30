@@ -87,26 +87,44 @@ sudo rm /usr/bin/fr24feed
 sudo cp fr24/usr/bin/fr24feed* /usr/bin
 sudo wget -O /etc/systemd/system/fr24feed.service https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/fr24feed.service
 sudo systemctl enable fr24feed
+```
 
+The following is to configure fr24feed, choose the settings as described below:
+```
 sudo fr24feed --signup
 sudo systemctl restart fr24feed
 ```
 Choose settings as follows:
 ```
 Would you like to use autoconfig (*yes*/no)$:
-yes
+no
 
-Select logfile mode (0-2)$:
+Step 4.1 - Receiver selection:
+Enter your receiver type (1-7)$:
+4
+
+Step 4.2 - Please select connection type:
+Enter your connection type (1-2)$:
+1
+
+Step 4.3A - Please enter your receiver's IP address/hostname
+127.0.0.1
+
+Step 4.3B - Please enter your receiver's data port number
+30005
+
+Step 5.1 - Would you like to enable RAW data feed on port 30334 (yes/no)$:
+no
+
+Step 5.2 - Would you like to enable Basestation data feed on port 30003 (yes/no)$:
+no
+
+Step 6 - Please select desired logfile mode:
 0
 
 ```
 Rerun the last 2 lines to reconfigure fr24feed.
 
-For more stable operation i'd recommend beast-tcp instead of avr-tcp (don't ask me why this is more reliable):
-```
-sudo sed -i -e 's/receiver=.*/receiver="beast-tcp"\r/' -e 's/host=.*/host="127.0.0.1:30005"\r/' /etc/fr24feed.ini
-sudo systemctl restart fr24feed
-```
 
 Check status / logs:
 ```
