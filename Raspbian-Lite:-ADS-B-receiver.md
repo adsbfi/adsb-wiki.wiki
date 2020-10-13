@@ -61,6 +61,8 @@ Once you are receiving aircraft on your local map for a couple of minutes, you c
 
 See also: https://flightaware.com/adsb/piaware/install
 
+If you're keen on keeping your stats, you'll have to use the feeder-id from the stats page you want to keep and configure piaware to use that id: https://discussions.flightaware.com/t/for-beginners-how-to-get-back-existing-station-number-in-a-fresh-install/30981/
+
 #### 978 stuff
 For a dual 1090 / 978 system add this stuff: https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump978-fa-and-feeding-adsbexchange-with-UAT-traffic
 
