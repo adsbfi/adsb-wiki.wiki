@@ -26,7 +26,7 @@ Choose one:
 ### Nice webinterface (will require readsb or dump1090-fa to be already installed, optional but you really want this):
 https://github.com/wiedehopf/tar1090#tar1090
 
-### Feed adsbexchange (optional)
+### Feed http://adsbexchange.com/ (optional)
 
 ```
 curl -o /tmp/feed.sh https://raw.githubusercontent.com/adsbxchange/adsb-exchange/master/install.sh
