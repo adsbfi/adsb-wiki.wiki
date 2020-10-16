@@ -1,6 +1,7 @@
 ### Antenna choices:
 - https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
 - https://store.adsbexchange.com/products/5-5dbi-1090-978-antenna
+- https://vinnant.sk/
 
 ### Coax cable:
 - https://amzn.to/31xFkDM (US Amazon)
