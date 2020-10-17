@@ -33,6 +33,9 @@ curl -o /tmp/feed.sh https://raw.githubusercontent.com/adsbxchange/adsb-exchange
 sudo bash /tmp/feed.sh
 ```
 
+Optional adsbexchange online map that shows only your receiver:
+https://github.com/adsbxchange/adsbexchange-stats
+
 See also: https://github.com/adsbxchange/adsb-exchange#obtaining-and-using-the-scripts
 
 ### Get some proper statistics (optional)
