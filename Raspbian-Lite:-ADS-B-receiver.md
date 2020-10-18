@@ -86,10 +86,11 @@ sudo rm /tmp/fr24 -rf
 mkdir /tmp/fr24
 cd /tmp
 
-# current version:
-wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.26-9_armhf.deb
-# or slightly older version if you have issues with the current one:
+# slightly older version if you have issues with the current one:
 wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.25-3_armhf.deb
+# or current version:
+wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.26-9_armhf.deb
+
 
 dpkg -x fr24.deb fr24
 sudo rm /usr/bin/fr24feed
