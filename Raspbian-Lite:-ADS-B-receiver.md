@@ -23,6 +23,10 @@ Choose one:
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 - somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
 
+### Airspy users ONLY
+
+After installing the decoder of your choice, run airspy-conf: https://github.com/wiedehopf/airspy-conf#airspy-conf
+
 ### Nice webinterface (will require readsb or dump1090-fa to be already installed, optional but you really want this):
 https://github.com/wiedehopf/tar1090#tar1090
 
