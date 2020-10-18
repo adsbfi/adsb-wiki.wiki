@@ -87,7 +87,7 @@ mkdir /tmp/fr24
 cd /tmp
 
 # current version:
-wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.26-5_armhf.deb
+wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.26-9_armhf.deb
 # or slightly older version if you have issues with the current one:
 wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.25-3_armhf.deb
 
