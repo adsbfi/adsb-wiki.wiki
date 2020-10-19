@@ -105,7 +105,7 @@ The following is to configure fr24feed, choose the settings as described below:
 sudo fr24feed --signup
 sudo systemctl restart fr24feed
 ```
-Choose settings as follows:
+Choose settings as follows (if not mentioned, it's up to you to decide)
 ```
 Would you like to use autoconfig (*yes*/no)$:
 no
