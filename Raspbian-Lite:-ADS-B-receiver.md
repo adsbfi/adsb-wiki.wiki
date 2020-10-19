@@ -23,7 +23,9 @@ Choose one:
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 - somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
 
-### If you use a piaware sd-card image, don't do any of the above, all the stuff below should work the same.
+### piaware sd-card users
+
+If you use a piaware sd-card image, don't do any of the steps above, all the stuff below should work the same.
 
 ### Airspy users ONLY
 
