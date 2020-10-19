@@ -26,6 +26,8 @@ Choose one:
 ### piaware sd-card users
 
 If you use a piaware sd-card image, don't do any of the steps above, all the stuff below should work the same.
+Obviously the steps to feed FA aren't relevant any more as that's already happening.
+978 will work a bit different.
 
 ### Airspy users ONLY
 
@@ -59,7 +61,7 @@ In case one of the feed clients (RB24, FR24) screws with your decoder, use the A
 
 The planefinder feed client usually doesn't interfere, same as always: don't install an extra dump1090, you already have a decoder.
 
-#### Feed Flightaware (optional, not necessary when starting from piaware sd-card image)
+#### Feed Flightaware (optional)
 
 ```
 wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_3.8.1_all.deb
