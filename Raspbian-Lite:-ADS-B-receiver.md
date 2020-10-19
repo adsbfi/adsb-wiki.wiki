@@ -23,6 +23,8 @@ Choose one:
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 - somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
 
+### If you use a piaware sd-card image, don't do any of the above, all the stuff below should work the same.
+
 ### Airspy users ONLY
 
 After installing the decoder of your choice, run airspy-conf: https://github.com/wiedehopf/airspy-conf#airspy-conf
@@ -55,7 +57,7 @@ In case one of the feed clients (RB24, FR24) screws with your decoder, use the A
 
 The planefinder feed client usually doesn't interfere, same as always: don't install an extra dump1090, you already have a decoder.
 
-#### Feed Flightaware (optional)
+#### Feed Flightaware (optional, not necessary when starting from piaware sd-card image)
 
 ```
 wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_3.8.1_all.deb
