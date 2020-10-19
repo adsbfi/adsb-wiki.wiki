@@ -82,6 +82,7 @@ If you have issues with the most recent version, use the wget line for the sligh
 sudo apt update
 sudo apt install -y perl wget
 sudo apt remove -y fr24feed
+sudo adduser --system --no-create-home fr24
 sudo rm /tmp/fr24 -rf
 mkdir /tmp/fr24
 cd /tmp
