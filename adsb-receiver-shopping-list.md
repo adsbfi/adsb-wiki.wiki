@@ -11,6 +11,7 @@
 
 ### USB rtl-sdr compatible receiver choices:
 - Blue FA pro stick from here: https://www.amazon.com/dp/B01M7REJJW
+- consider adding the FA filter to the FA pro stick (solves interference issues): https://www.amazon.com/ADS-B-Dual-1090-Band-Pass-Filter/dp/B010GBQXK8
 - Green AirNav stick from here: https://www.radarbox24.com/store
 - RTL-SDR Blog V3 from here: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/ or here https://www.amazon.com/dp/B0129EBDS2
 - Best performance: https://github.com/wiedehopf/adsb-wiki/wiki/Useful-items-for-purchase#highly-recommended-combination-of-lna--dongle
