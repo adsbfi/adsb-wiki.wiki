@@ -6,7 +6,7 @@
 
 **Use this command to get the percentage of strong messages:**
 ```
-awk "$(cat /run/{dump1090,dump1090-fa,readsb}/stats.json| grep total | sed 's/.*accepted":\[\([0-9]*\).*strong_signals":\([0-9]*\).*/BEGIN {printf "\\nPercentage of strong messages: %.3f \\n" , \2 * 100 \/ \1}/')"
+awk "$(cat /run/{dump1090,dump1090-fa,readsb}/stats.json | grep total | sed 's/.*accepted":\[\([0-9]*\).*strong_signals":\([0-9]*\).*/BEGIN {printf "\\nPercentage of strong messages: %.3f \\n" , \2 * 100 \/ \1}/')"
 ```
 
 
