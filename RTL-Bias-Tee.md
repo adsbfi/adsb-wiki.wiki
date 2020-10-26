@@ -1,3 +1,15 @@
+## Script that works for readsb and dump1090-fa
+
+Enable biastee on readsb/dump1090-fa service start:
+```
+curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/biastee-enable.sh | sudo bash
+```
+
+Disable the biastee being automatically enabled by the script above:
+```
+curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/biastee-disable.sh | sudo bash
+```
+
 ## dump1090-fa
 
 Originally in 2017 @obj (Oliver Jowett) has proposed a method to turn on bias-t by adding a command in dump1090-fa.service.
