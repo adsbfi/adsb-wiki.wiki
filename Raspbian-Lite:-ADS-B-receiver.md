@@ -124,7 +124,7 @@ Step 4.2 - Please select connection type:
 Enter your connection type (1-2)$:
 1
 
-Step 4.3A - Please enter your receiver's IP address/hostname
+Step 4.3A - Please enter your receiver's IP address/hostname (127.0.0.1 means this computer, use 127.0.0.1, don't use the local network IP)
 127.0.0.1
 
 Step 4.3B - Please enter your receiver's data port number
