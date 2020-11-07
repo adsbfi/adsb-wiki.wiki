@@ -1,31 +1,41 @@
 ### ADS-B / beast data with reduced bandwidth
 
-This replaces the socat in the first paragraph, using less bandwidth.
-
-
-```
-git clone https://github.com/adsbxchange/readsb.git
-```
+https://github.com/adsbxchange/readsb
 
 Some hints if you have trouble building: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
 
-```readsb --net --net-only --quiet --net-beast-reduce-interval 0.5 --net-connector feed.adsbexchange.com,30005,beast_reduce_out --net-heartbeat 60 --net-ro-size 1280 --net-ro-interval 0.2 --net-ro-port 0 --net-sbs-port 0 --net-bi-port 0 --net-bo-port 0 --net-ri-port 0 --net-connector 127.0.0.1,30005,beast_in
+```bash
+readsb --net --net-only --quiet --net-beast-reduce-interval 0.5 --net-connector feed.adsbexchange.com,30004,beast_reduce_out,feed.adsbexchange.com,64004 --net-heartbeat 60 --net-ro-size 1280 --net-ro-interval 0.2 --net-ro-port 0 --net-sbs-port 0 --net-bi-port 0 --net-bo-port 0 --net-ri-port 0 --net-connector 127.0.0.1,30005,beast_in
 ```
 
 You can also install the package and add this to your command line arguments in the configuration file:
 ```
---net-beast-reduce-interval 0.5 --net-connector feed.adsbexchange.com,30005,beast_reduce_out 
+--net-beast-reduce-interval 0.5 --net-connector feed.adsbexchange.com,30004,beast_reduce_out,feed.adsbexchange.com,64004
 ```
+
+If you need the feeder to use less internet bandwidth, i'd recommend increasing --net-beast-reduce-interval to 1 or even 2.
+In that case you might also not want to use MLAT as it also uses a bit of bandwidth.
+Typical data usage ADS-B: 1 kB/s per 10 aircraft being received.
+Typical data usage MLAT: varies, 1 to 2 kB/s for a receiver that sees 50 aircraft. bandwidth usage does not necessarily increase with aircraft count.
 
 ### MLAT
 
 https://github.com/adsbxchange/mlat-client
+
+It's recommended to install into a python virtualenv
 ```
-git clone https://github.com/adsbxchange/mlat-client.git
+git clone --depth 5 https://github.com/adsbxchange/mlat-client.git /tmp/mlat-client
+cd /tmp/mlat-client
+VENV=/usr/local/share/adsbexchange/venv
+mkdir -p $VENV
+/usr/bin/python3 -m venv $VENV
+source $VENV/bin/activate
+python3 setup.py build
+python3 setup.py install
 ```
 
 ```
-/usr/bin/mlat-client --input-type dump1090 --no-udp --input-connect localhost:30005 --server feed.adsbexchange.com:31090 --user your_user_123_unique --lat 50.12345 --lon 10.12345 --alt 255m --results beast,connect,localhost:30104 --results basestation,listen,31003
+/usr/local/share/adsbexchange/venv/bin/mlat-client --input-type dump1090 --no-udp --input-connect localhost:30005 --server feed.adsbexchange.com:31090 --user your_user_123_unique --lat 50.12345 --lon 10.12345 --alt 255m --results beast,connect,localhost:30104 --results basestation,listen,31003
 ```
 
 Username must be unique, coordinates need to precise to 5 m / 15 ft.
