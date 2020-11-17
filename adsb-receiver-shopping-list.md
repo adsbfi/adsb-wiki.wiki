@@ -20,7 +20,7 @@
 - https://www.amazon.co.uk/dp/B01GNGZAIG
 - https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectPath=/Shops/64807909/Products/53200
 - DIY start: SDR with dipole antenna kit: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/
-  (ADS-B: dipole antenna with small inserts, end to end 13.8 cm / 5.43 in, one end to the sky, one end towards the ground, if possible connect with 2m coax due to losses)
+  (ADS-B: dipole antenna with small inserts, end to end 13.8 cm / 5.43 in, one end to the sky, one end towards the ground, if possible connect without included 2m coax due to losses)
 
 ### Micro sd-card (others will do, just an example):
 - https://www.amazon.com/dp/B06XX29S9Q
