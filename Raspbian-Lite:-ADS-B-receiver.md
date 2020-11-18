@@ -23,15 +23,19 @@ Choose one:
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 - somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
 
-### piaware sd-card users
+#### piaware sd-card users
 
 If you use a piaware sd-card image, don't do any of the steps above, all the stuff below should work the same.
 Obviously the steps to feed FA aren't relevant any more as that's already happening.
 978 will work a bit different.
 
-### Airspy users ONLY
+#### Airspy users ONLY
 
 After installing the decoder of your choice, run airspy-conf: https://github.com/wiedehopf/airspy-conf#airspy-conf
+
+#### rtl-sdr v3 bias-t
+
+If you need to enable the bias-t on the rtl-sdr v3 SDR, try this: https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
 
 ### Nice webinterface (will require readsb or dump1090-fa to be already installed, optional but you really want this):
 https://github.com/wiedehopf/tar1090#tar1090
