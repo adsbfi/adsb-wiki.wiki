@@ -1,12 +1,10 @@
-### Get Raspbian Lite and image to the sd-card
+### Get Raspberry Pi OS Lite / Raspbian Lite and image to the sd-card
 
-https://www.raspberrypi.org/downloads/raspbian/
+Raspberry Pi Imager: https://www.raspberrypi.org/software/
+(In the imager select Raspberry Pi OS (other) --> Raspberry Pi OS Lite)
 
-Currently named Buster:
-```
-Raspbian Buster Lite
-Minimal image based on Debian Buster
-```
+or download Raspberry Pi OS Lite and write it to the sd-card with your preferred application:
+https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-32-bit
 
 Install / imaging guide:
 https://www.raspberrypi.org/documentation/installation/installing-images/README.md
