@@ -35,7 +35,7 @@ After installing the decoder of your choice, run airspy-conf: https://github.com
 
 If you need to enable the bias-t on the rtl-sdr v3 SDR, try this: https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
 
-### Nice webinterface (will require readsb or dump1090-fa to be already installed, optional but you really want this):
+### Tar1090, webinterface with many more features than the dump1090-fa/SkyView interface (will require readsb or dump1090-fa to be already installed, optional but you really want this):
 https://github.com/wiedehopf/tar1090#tar1090
 
 ### Feed [adsbexchange.com](https://www.adsbexchange.com) (optional)
