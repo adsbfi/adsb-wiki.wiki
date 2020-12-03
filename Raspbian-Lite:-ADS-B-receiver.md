@@ -1,4 +1,4 @@
-### Get Raspberry Pi OS Lite / Raspbian Lite and image to the sd-card
+## 1. Get Raspberry Pi OS Lite / Raspbian Lite and image to the sd-card
 
 Raspberry Pi Imager: https://www.raspberrypi.org/software/
 (In the imager select Raspberry Pi OS (other) --> Raspberry Pi OS Lite)
@@ -15,7 +15,7 @@ https://www.raspberrypi.org/documentation/remote-access/ssh/
 
 Otherwise enable / use SSH afterwards in raspi-config.
 
-### Decoder to talk to the SDR
+## 2. Decoder to talk to the SDR
 Choose one:
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
@@ -35,26 +35,26 @@ After installing the decoder of your choice, run airspy-conf: https://github.com
 
 If you need to enable the bias-t on the rtl-sdr v3 SDR, try this: https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
 
-### Tar1090, webinterface with many more features than the dump1090-fa/SkyView interface (will require readsb or dump1090-fa to be already installed, optional but you really want this):
+## 3. Tar1090, webinterface with many more features than the dump1090-fa/SkyView interface (will require readsb or dump1090-fa to be already installed, optional but you really want this):
 https://github.com/wiedehopf/tar1090#tar1090
 
-### Feed [adsbexchange.com](https://www.adsbexchange.com) (optional)
+## 4. Feed [adsbexchange.com](https://www.adsbexchange.com) (optional)
 
 ```
 curl -o /tmp/feed.sh https://raw.githubusercontent.com/adsbxchange/adsb-exchange/master/install.sh
 sudo bash /tmp/feed.sh
 ```
 
-Optional adsbexchange online map that shows only your receiver:
+Optional adsbexchange online map for your receiver (simple way to show someone else what you receive):
 https://github.com/adsbxchange/adsbexchange-stats
 
 See also: https://github.com/adsbxchange/adsb-exchange#obtaining-and-using-the-scripts
 
-### Get some proper statistics (optional)
+## 5. Graphs1090: Get some proper statistics (optional)
 
 https://github.com/wiedehopf/graphs1090#graphs1090
 
-### Other feed clients 
+## 6. Other feed clients 
 
 When asked, specify a network Beast receiver IP 127.0.0.1 port 30005 (beast protocol).
 Specifying DVB-T will interfere with the decoder you already installed.
@@ -63,10 +63,10 @@ In case one of the feed clients (RB24, FR24) screws with your decoder, use the A
 
 The planefinder feed client usually doesn't interfere, same as always: don't install an extra dump1090, you already have a decoder.
 
-#### Feed Flightaware (optional)
+### 7. Feed Flightaware (optional)
 
 ```
-wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_3.8.1_all.deb
+wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_4.0_all.deb
 sudo dpkg -i /tmp/piaware-repo.deb
 sudo apt update
 sudo apt install piaware
@@ -78,10 +78,10 @@ See also: https://flightaware.com/adsb/piaware/install
 
 If you're keen on keeping your stats, you'll have to use the feeder-id from the stats page you want to keep and configure piaware to use that id: https://discussions.flightaware.com/t/for-beginners-how-to-get-back-existing-station-number-in-a-fresh-install/30981/
 
-#### 978 stuff
+### 8. 978 / UAT (only used in the USA)
 For a dual 1090 / 978 system add this stuff: https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump978-fa-and-feeding-adsbexchange-with-UAT-traffic
 
-#### Feed FR24 (optional)
+### 9. Feed FR24 (optional)
 
 I'd recommend installing fr24 like this without using their debian package.
 If you have issues with the most recent version, use the wget line for the slightly older version.
