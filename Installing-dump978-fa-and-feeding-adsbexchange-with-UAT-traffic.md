@@ -44,6 +44,8 @@ If you already feed ADS-B/1090, you'll still need this in addition to the normal
 graphs1090 should add 4 978 graphs at the bottom of the page:
 https://github.com/wiedehopf/graphs1090#graphs1090
 
+Set the location in /etc/default/skyaware978 so that the range graph works (--lat 50.1234 --lon 20.4567)
+
 ### Separate non-FA display for 978 traffic:
 
 https://github.com/wiedehopf/tar1090#multiple-instances
