@@ -7,3 +7,6 @@ for i in {1..50}; do
   diff -s /run/testFile /tmp/testFile
 done
 ```
+
+It should say that the files are identical 50 times.
+If the files differ your sd-card or much less likely your RPi is bad.
