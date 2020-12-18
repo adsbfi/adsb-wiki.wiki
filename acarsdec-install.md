@@ -20,7 +20,7 @@ sudo systemctl restart acarsdec
 
 ### Check the log for errors and follow along with received messages
 ```
-sduo journalctl -ef -u acarsdec
+sudo journalctl -ef -u acarsdec
 
 ```
 
