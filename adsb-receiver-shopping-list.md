@@ -14,7 +14,11 @@
 - consider adding the FA filter to the FA pro stick (solves interference issues): https://www.amazon.com/ADS-B-Dual-1090-Band-Pass-Filter/dp/B010GBQXK8
 - Green AirNav stick from here: https://www.radarbox24.com/store
 - RTL-SDR Blog V3 from here: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/ or here https://www.amazon.com/dp/B0129EBDS2
-- Best performance: https://github.com/wiedehopf/adsb-wiki/wiki/Useful-items-for-purchase#highly-recommended-combination-of-lna--dongle
+
+### high performance SDR LNA combo:
+- https://www.amazon.com/Performance-Triple-Amplifier-RTL-SDR-Blog/dp/B078TBG4H8 https://www.rtl-sdr.com/product/rtl-sdr-blog-ads-b-triple-filtered-lna-bias-tee-powered/
+- RTL-SDR Blog V3 from here: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/ or here https://www.amazon.com/dp/B0129EBDS2
+- requires enabling the biastee (https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee)
 
 ### budget option: antenna + SDR (lower range)
 - https://www.amazon.co.uk/dp/B01GNGZAIG
@@ -32,4 +36,7 @@
 
 ### RPi3 (probably overpriced, RPi4 might be cheaper)
 - CanaKit Raspberry Pi kit: https://www.amazon.com/CanaKit-Raspberry-Premium-Supply-Listed/dp/B01C6EQNNK
+
+### software setup, see this page:
+- https://github.com/wiedehopf/adsb-wiki/wiki/Raspbian-Lite:-ADS-B-receiver
 
