@@ -1,3 +1,5 @@
+If you don't have the required hardware yet have a look at this shopping list: https://github.com/wiedehopf/adsb-wiki/wiki/adsb-receiver-shopping-list
+
 ## 1. Get Raspberry Pi OS Lite / Raspbian Lite and image to the sd-card
 
 Raspberry Pi Imager: https://www.raspberrypi.org/software/
