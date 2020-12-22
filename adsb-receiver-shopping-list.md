@@ -15,9 +15,11 @@
 - Green AirNav stick from here: https://www.radarbox24.com/store
 - RTL-SDR Blog V3 from here: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/ or here https://www.amazon.com/dp/B0129EBDS2
 
-### high performance SDR LNA combo:
-- https://www.amazon.com/Performance-Triple-Amplifier-RTL-SDR-Blog/dp/B078TBG4H8 https://www.rtl-sdr.com/product/rtl-sdr-blog-ads-b-triple-filtered-lna-bias-tee-powered/
-- RTL-SDR Blog V3 from here: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/ or here https://www.amazon.com/dp/B0129EBDS2
+### high performance SDR + LNA combo:
+- RTL-SDR Blog V3 from here: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/
+- or here https://www.amazon.com/dp/B0129EBDS2
+- triple filtered LNA from here: https://www.amazon.com/Performance-Triple-Amplifier-RTL-SDR-Blog/dp/B078TBG4H8
+- or here: https://www.rtl-sdr.com/product/rtl-sdr-blog-ads-b-triple-filtered-lna-bias-tee-powered/
 - requires enabling the biastee (https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee)
 
 ### budget option: antenna + SDR (lower range)
