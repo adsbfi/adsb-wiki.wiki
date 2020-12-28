@@ -3,8 +3,8 @@
 ```
 sudo apt update
 sudo apt install -y git build-essential debhelper libusb-1.0-0-dev
-sudo apt install -y librtlsdr-dev librtlsdr0 pkg-config dh-systemd 
-sudo apt install -y libncurses5-dev lighttpd zlib1g-dev zlib1g
+sudo apt install -y librtlsdr-dev pkg-config dh-systemd 
+sudo apt install -y libncurses5-dev zlib1g-dev
 ```
 
 ## Install the rtl-sdr udev rules
@@ -70,6 +70,14 @@ The IP address / port is where your beast data source is.
 #### net-only: fetch data from 192.168.2.8:20005 and send it to 192.168.2.7:30004
 ```
 RECEIVER_OPTIONS="--net-only --net-connector 192.168.2.8,20005,beast_in --net-connector 192.168.2.7,30004,beast_reduce_out"
+```
+
+### Uninstall
+
+```
+sudo apt remove readsb
+# the following are stuff that were needed to build it, don't remove them if you need them to build other software :)
+sudo apt remove debhelper libusb-1.0-0-dev librtlsdr-dev pkg-config dh-systemd libncurses5-dev zlib1g-dev
 ```
 
 ### Mictronics readsb
