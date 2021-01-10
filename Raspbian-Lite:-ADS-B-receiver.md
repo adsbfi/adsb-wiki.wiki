@@ -22,6 +22,7 @@ Choose one:
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 - somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
+- For the local map and the graphs to have all functions it's important to set the location as described in whichever of the links above you choose
 
 #### piaware sd-card users
 
@@ -56,7 +57,11 @@ See also: https://github.com/adsbxchange/adsb-exchange#obtaining-and-using-the-s
 
 https://github.com/wiedehopf/graphs1090#graphs1090
 
-## 6. Other feed clients 
+## 6. Automatic gain optimization (optional)
+
+https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
+
+## 7. Other feed clients (optional)
 
 When asked, specify a network Beast receiver IP 127.0.0.1 port 30005 (beast protocol).
 Specifying DVB-T will interfere with the decoder you already installed.
@@ -65,7 +70,7 @@ In case one of the feed clients (RB24, FR24) screws with your decoder, use the A
 
 The planefinder feed client usually doesn't interfere, same as always: don't install an extra dump1090, you already have a decoder.
 
-### 7. Feed Flightaware (optional)
+### 8. Feed Flightaware (optional)
 
 ```
 wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_4.0_all.deb
@@ -80,10 +85,10 @@ See also: https://flightaware.com/adsb/piaware/install
 
 If you're keen on keeping your stats, you'll have to use the feeder-id from the stats page you want to keep and configure piaware to use that id: https://discussions.flightaware.com/t/for-beginners-how-to-get-back-existing-station-number-in-a-fresh-install/30981/
 
-### 8. 978 / UAT (only used in the USA)
+### 9. 978 / UAT (only used in the USA)
 For a dual 1090 / 978 system add this stuff: https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump978-fa-and-feeding-adsbexchange-with-UAT-traffic
 
-### 9. Feed FR24 (optional)
+### 10. Feed FR24 (optional)
 
 I'd recommend installing fr24 like this without using their debian package.
 If you have issues with the most recent version, use the wget line for the slightly older version.
