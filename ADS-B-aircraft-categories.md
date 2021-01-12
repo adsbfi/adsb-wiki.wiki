@@ -20,3 +20,5 @@ C1 = Surface Vehicle - Emergency Vehicle
 C2 = Surface Vehicle - Service Vehicle
 C3 = Fixed Ground or Tethered Obstruction
 ```
+
+See also this image: https://imgur.com/a/PIQYx0W
