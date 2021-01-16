@@ -18,7 +18,7 @@ https://www.raspberrypi.org/documentation/remote-access/ssh/
 Otherwise enable / use SSH afterwards in raspi-config.
 
 ## 2. Decoder to talk to the SDR
-Choose one:
+Choose one: (readsb will install my version of readsb which is a derivative of dump1090-fa, so if you ask me, use readsb but i'm biased)
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 - somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
