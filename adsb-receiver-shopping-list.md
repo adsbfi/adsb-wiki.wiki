@@ -1,13 +1,16 @@
 ### Antenna choices:
 - https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
 - https://store.adsbexchange.com/products/5-5dbi-1090-978-antenna
-- https://vinnant.sk/
+- https://vinnant.sk/store/product/col10905-s
+- https://vinnant.sk/store?productlist-search=&productlist-sort=created-desc&productlist-categories=1090mhz&productlist-itemcount=20
+- https://dpdproductions.com/collections/aviation-base-mobile-antennas/products/ads-b-vertical-outdoor-base-antenna
 
 ### Coax cable:
 - https://amzn.to/31xFkDM (US Amazon)
 - LMR400 for runs longer than 5m/15ft
 - LMR240 or H155 for runs for shorter runs (LMR400 is still better)
 - MPD coax: https://usacoax.com/
+- https://vinnant.sk/store?productlist-search=&productlist-sort=created-desc&productlist-categories=cables&productlist-itemcount=20
 
 ### USB rtl-sdr compatible receiver choices:
 - Blue FA pro stick from here: https://www.amazon.com/dp/B01M7REJJW
