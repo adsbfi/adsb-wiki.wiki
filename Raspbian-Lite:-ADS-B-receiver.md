@@ -19,7 +19,7 @@ Otherwise enable / use SSH afterwards in raspi-config.
 
 ## 2. Decoder to talk to the SDR
 Choose one: (readsb will install my version of readsb which is a derivative of dump1090-fa, so if you ask me, use readsb but i'm biased)
-- https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
+- https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb (recommended by the author of this page)
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 - somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
 - For the local map and the graphs to have all functions it's important to set the location as described in whichever of the links above you choose
