@@ -1,3 +1,13 @@
+## What is required:
+
+- antenna
+- coax
+- SDR / receiver
+- power supply
+- micro sd-card and a Raspberry Pi
+
+See also the budget options which include antenna / coax / SDR in one package.
+
 ### Antenna choices:
 - https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
 - https://store.adsbexchange.com/products/5-5dbi-1090-978-antenna
