@@ -29,13 +29,13 @@ Will be available at http://192.168.XX.YY/tar1090
 ```
 cd /tmp
 wget -O mic-readsb.zip https://github.com/Mictronics/readsb/archive/master.zip
-rm -rf mic-readsb
+rm /tmp/mic-readsb -rf
 unzip -d mic-readsb mic-readsb.zip
-rm -rf /usr/share/readsb/html
-mkdir -p /usr/share/readsb/html
-cp -a mic-readsb/readsb-master/webapp/src/* /usr/share/readsb/html
-    
-rm -rf mic-readsb mic-readsb.zip
+sudo rm -rf /usr/share/readsb/html
+sudo mkdir -p /usr/share/readsb/html
+sudo cp -a mic-readsb/readsb-master/webapp/src/* /usr/share/readsb/html
+sudo lighttpd-enable-mod readsb
+rm /tmp/mic-readsb /tmp/mic-readsb.zip -rf
 ```
 
 http://192.168.XX.YY/radar
