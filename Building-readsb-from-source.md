@@ -141,3 +141,16 @@ wget -O /tmp/rtl-sdr.rules https://raw.githubusercontent.com/wiedehopf/adsb-scri
 sudo cp /tmp/rtl-sdr.rules /etc/udev/rules.d/
 sudo udevadm control --reload-rules
 ```
+
+### Updating the aircraft database used by the old /radar interface
+```
+cd /tmp
+wget -O mic-protobuf.zip https://github.com/Mictronics/readsb-protobuf/archive/dev.zip
+rm -r readsb-protobuf-dev                                     
+unzip mic-protobuf.zip
+sudo cp -a readsb-protobuf-dev/webapp/src/db/* /usr/share/readsb/html/db
+rm -r mic-protobuf.zip readsb-protobuf-dev
+```
+Note that the protobuf version we get the update DB from is the current development of readsb by Mictronics.
+Unfortunately readsb-protobuf does not work with tar1090/graphs1090. If you don't care for those two, give Mictronics new version a try: https://github.com/Mictronics/readsb-protobuf/
+Note you'll have to compile / install yourself, no install script.
