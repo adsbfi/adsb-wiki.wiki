@@ -22,6 +22,8 @@ Otherwise enable / use SSH afterwards in raspi-config.
 Note that on first boot after writing the sd-card image it can take 3 to 10 minutes for the Raspberry Pi to initialize.
 This is usually done once the green LED stops blinking as much.
 (technical detail: the main partition is enlarged which can take some time)
+To reduce disk writes to the sd-card it's advisable to remove rsyslog: `sudo apt remove rsyslog -y`
+All logs you need should be available via journalctl and are stored in memory / lost on reboot.
 
 ## 2. Decoder to talk to the SDR
 Choose one: (readsb will install my version of readsb which is a derivative of dump1090-fa, so if you ask me, use readsb but i'm biased)
