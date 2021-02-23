@@ -15,6 +15,11 @@ See also the budget options which include antenna / coax / SDR in one package.
 - https://vinnant.sk/store?productlist-search=&productlist-sort=created-desc&productlist-categories=1090mhz&productlist-itemcount=20
 - https://dpdproductions.com/collections/aviation-base-mobile-antennas/products/ads-b-vertical-outdoor-base-antenna
 
+#### do it yourself antennas:
+- Very good but not as easy to get right: https://www.mictronics.de/posts/G7RGQ-Antenna-1090MHz/
+- Best first DIY antenna: https://discussions.flightaware.com/t/quick-spider-no-soldering-no-connector/19181
+- Improving the common whip antenna: https://discussions.flightaware.com/t/how-to-improve-performance-of-whip-antenna-of-dvb-t/17325/25?u=wiedehopf
+
 ### Coax cable:
 - https://amzn.to/31xFkDM (US Amazon)
 - LMR400 for runs longer than 5m/15ft
