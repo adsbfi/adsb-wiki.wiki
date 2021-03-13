@@ -40,6 +40,12 @@ See also the budget options which include antenna / coax / SDR in one package.
 - or here: https://www.rtl-sdr.com/product/rtl-sdr-blog-ads-b-triple-filtered-lna-bias-tee-powered/
 - requires enabling the biastee (https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee)
 
+### LNA for 978 and 1090, good for use with the adsbexchange dual band antenna
+
+- https://gpio.com/collections/filtered-low-noise-amplifier/products/ads-b-dual-band-filtered-lna-978-mhz-1090-mhz
+
+combined and placed before the Y splitter ... into two rtl-sdr v3 or nesdr SDRs should provide good dual band reception.
+
 ### budget option: antenna + SDR (lower range)
 - https://www.amazon.co.uk/dp/B01GNGZAIG
 - https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectPath=/Shops/64807909/Products/53200
