@@ -6,7 +6,7 @@ Welcome to adsb-wiki!
 
 * [[Debug commands]]
 
-* [Rpi dropping off the network potential workaround][[Raspbian-Lite:-ADS-B-receiver#potential-workaround-for-some-issues-with-the-rpi-losing-network-connectivity-due-to-dhcpcd-not-restarting-after-a-segfault]]
+* [Rpi dropping off the network potential workaround](Raspbian-Lite:-ADS-B-receiver#potential-workaround-for-some-issues-with-the-rpi-losing-network-connectivity-due-to-dhcpcd-not-restarting-after-a-segfault)
 
 * [[RTL Bias Tee]]
 
