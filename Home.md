@@ -6,6 +6,8 @@ Welcome to adsb-wiki!
 
 * [[Debug commands]]
 
+* [[Raspbian-Lite:-ADS-B-receiver#potential-workaround-for-some-issues-with-the-rpi-losing-network-connectivity-due-to-dhcpcd-not-restarting-after-a-segfault]]
+
 * [[RTL Bias Tee]]
 
 * [[How to change gain]]
