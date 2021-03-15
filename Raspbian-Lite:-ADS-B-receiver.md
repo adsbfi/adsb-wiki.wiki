@@ -173,3 +173,17 @@ If you would like to stop feeding fr24, just disable the service as nothing is r
 ```
 sudo systemctl disable --now fr24feed
 ```
+
+### Potential workaround for some issues with the RPi losing network connectivity due to dhcpcd not restarting after a segfault:
+```
+sudo mkdir -p /etc/systemd/system/dhcpcd.service.d
+sudo tee /etc/systemd/system/dhcpcd.service.d/restart.conf <<"EOF"
+[Service]
+Restart=always
+RestartSec=5s
+StartLimitInterval=1
+StartLimitBurst=100
+EOF
+sudo systemctl daemon-reload
+sudo systemctl restart dhcpcd
+```
