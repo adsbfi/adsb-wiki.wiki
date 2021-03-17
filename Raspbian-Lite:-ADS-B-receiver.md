@@ -15,7 +15,7 @@ https://www.raspberrypi.org/documentation/installation/installing-images/README.
 
 Configure via text files on the visible partition if you don't want to connect a keyboard/monitor to the RPi:
 https://www.raspberrypi.org/documentation/configuration/wireless/headless.md
-https://www.raspberrypi.org/documentation/remote-access/ssh/
+https://www.raspberrypi.org/documentation/remote-access/ssh/ (skip to point 3.)
 
 Note that on first boot after writing the sd-card image it can take 3 to 10 minutes for the Raspberry Pi to initialize.
 This is usually done once the green LED stops blinking as much. (technical detail: the main partition is enlarged which can take some time)
