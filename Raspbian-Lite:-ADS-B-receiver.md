@@ -17,9 +17,10 @@ Configure via text files on the visible partition if you don't want to connect a
 https://www.raspberrypi.org/documentation/configuration/wireless/headless.md
 https://www.raspberrypi.org/documentation/remote-access/ssh/ (skip to point 3.)
 
-Note that on first boot after writing the sd-card image it can take 3 to 10 minutes for the Raspberry Pi to initialize.
+On first boot after writing the sd-card image it can take up to 5 minutes for the Raspberry Pi to initialize.
 This is usually done once the green LED stops blinking as much. (technical detail: the main partition is enlarged which can take some time)
-Log in with user pi and password raspberry. It's advisable to change the password by typing the command `passwd`.
+
+Now connect via SSH and log in with user pi and password raspberry. It's advisable to change the password by typing the command `passwd`.
 
 All logs you need should be available via journalctl and are stored in memory / lost on reboot.
 So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's not really needed:
