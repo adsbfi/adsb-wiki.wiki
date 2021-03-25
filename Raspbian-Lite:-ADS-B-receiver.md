@@ -1,6 +1,6 @@
 If you don't have the required hardware yet have a look at this shopping list: https://github.com/wiedehopf/adsb-wiki/wiki/adsb-receiver-shopping-list
 
-If you aren't on a Rasbperry Pi but on pretty much any Ubuntu or Debian on any architecture, the following software should still work without issues: readsb, tar1090, adsbexchange feed, graphs1090, airspy-conf, biastee, autogain. (the other software will only run on a Raspberry Pi or you'll need to find packages for your architecture)
+If you aren't on a Rasbperry Pi but on pretty much **any Ubuntu or Debian on any architecture**, the following software should still work without issues: readsb, tar1090, adsbexchange feed, graphs1090, airspy-conf, biastee, autogain. (the other software will only run on a Raspberry Pi or you'll need to find packages for your architecture)
 
 ## 1. Get Raspberry Pi OS Lite / Raspbian Lite and image to the sd-card
 
