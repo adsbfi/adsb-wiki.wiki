@@ -1,5 +1,5 @@
-**Guide starting from point 2. will work on any Debian or Ubuntu based system:**
-The following software should still work without issues: readsb, tar1090, adsbexchange feed, graphs1090, airspy-conf, biastee, autogain. (the other software mentioned isn't necessary and will only run on a Raspberry Pi or you'll need to find packages for your architecture)
+**Most of this guide also works on other Debian / Ubuntu systems:**
+- Only the following parts work on a Debian / Ubuntu system: readsb, tar1090, adsbexchange feed, graphs1090, airspy-conf, biastee, autogain. - the other software mentioned will only run on a Raspberry Pi (there are ways around this but it's not simple)
 
 If you don't have the required hardware yet have a look at this shopping list: https://github.com/wiedehopf/adsb-wiki/wiki/adsb-receiver-shopping-list
 
