@@ -6,21 +6,23 @@ If you don't have the required hardware yet have a look at this shopping list: h
 
 ## 1. Get Raspberry Pi OS Lite / Raspbian Lite and image to the sd-card
 
-Raspberry Pi Imager: https://www.raspberrypi.org/software/
-(In the imager select Raspberry Pi OS (other) --> Raspberry Pi OS Lite)
+Use the Raspberry Pi Imager:
+- https://www.raspberrypi.org/software/ (In the imager select Raspberry Pi OS (other) --> Raspberry Pi OS Lite)
 
-or download Raspberry Pi OS Lite and write it to the sd-card with your preferred application:
-https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-32-bit
+Or download Raspberry Pi OS Lite and write it to the sd-card with your preferred application:
+- https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-32-bit
 
-Install / imaging guide:
-https://www.raspberrypi.org/documentation/installation/installing-images/README.md
+If you need extra hints, check the install / imaging guide:
+- https://www.raspberrypi.org/documentation/installation/installing-images/README.md
 
-Configure via text files on the visible partition if you don't want to connect a keyboard/monitor to the RPi:
-https://www.raspberrypi.org/documentation/configuration/wireless/headless.md
-https://www.raspberrypi.org/documentation/remote-access/ssh/ (skip to point 3.)
+Configuration without connectin a monitor / keyboard to the RPi:
+- Remove the sd-card and connect it again to your computer
+- Then configure using text files on the visible partition, for details see these 2 links:
+- https://www.raspberrypi.org/documentation/configuration/wireless/headless.md
+- https://www.raspberrypi.org/documentation/remote-access/ssh/ (skip to point 3. on that page)
 
 On first boot after writing the sd-card image it can take up to 5 minutes for the Raspberry Pi to initialize.
-This is usually done once the green LED stops blinking as much. (technical detail: the main partition is enlarged which can take some time)
+This is usually finished once the green LED stops blinking as much. (technical detail: the main partition is enlarged which can take some time)
 
 Now connect via SSH and log in with user pi and password raspberry. It's advisable to change the password by typing the command `passwd`.
 
@@ -52,21 +54,18 @@ After installing the decoder of your choice, run airspy-conf: https://github.com
 If you need to enable the bias-t on the rtl-sdr v3 SDR, try this: https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
 
 ## 3. Tar1090, webinterface with many more features than the dump1090-fa/SkyView interface (will require readsb or dump1090-fa to be already installed, optional but you really want this):
+
 https://github.com/wiedehopf/tar1090#tar1090
 
 ## 4. Feed [adsbexchange.com](https://www.adsbexchange.com) (optional)
 
 Install the adsbexchange feed client:
-
-https://github.com/adsbxchange/adsb-exchange#install-the-adsbexchange-feed-client
+- https://github.com/adsbxchange/adsb-exchange#install-the-adsbexchange-feed-client
 
 Should get you MLAT results on your local map if there are ModeS aircraft without ADS-B in your area and the coverage is sufficient.
 
 Optional adsbexchange online map for your receiver (simple way to show someone else what you receive):
-
-https://github.com/adsbxchange/adsbexchange-stats
-
-See also: https://github.com/adsbxchange/adsb-exchange#obtaining-and-using-the-scripts
+- https://github.com/adsbxchange/adsbexchange-stats
 
 ## 5. Graphs1090: Get some proper statistics (optional)
 
@@ -129,8 +128,8 @@ sudo cp fr24/usr/bin/fr24feed* /usr/bin
 sudo wget -O /etc/systemd/system/fr24feed.service https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/fr24feed.service
 sudo systemctl enable fr24feed
 ```
-
-The following is to configure fr24feed, choose the settings as described below:
+Configure fr24feed:
+- choose the settings as described below:
 ```
 sudo fr24feed --signup
 sudo systemctl restart fr24feed
