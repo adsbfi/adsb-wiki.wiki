@@ -56,10 +56,7 @@ https://github.com/wiedehopf/tar1090#tar1090
 
 ## 4. Feed [adsbexchange.com](https://www.adsbexchange.com) (optional)
 
-```
-curl -o /tmp/feed.sh https://raw.githubusercontent.com/adsbxchange/adsb-exchange/master/install.sh
-sudo bash /tmp/feed.sh
-```
+Installing the feed client: https://github.com/adsbxchange/adsb-exchange#install-the-adsbexchange-feed-client
 Should get you MLAT results on your local map if there are ModeS aircraft without ADS-B in your area and the coverage is sufficient.
 
 Optional adsbexchange online map for your receiver (simple way to show someone else what you receive):
