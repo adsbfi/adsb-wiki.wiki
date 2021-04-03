@@ -1,3 +1,4 @@
+Start by opening the dhcpcd configuaration with the editor nano:
 ```
 sudo nano /etc/dhcpcd.conf
 ```
