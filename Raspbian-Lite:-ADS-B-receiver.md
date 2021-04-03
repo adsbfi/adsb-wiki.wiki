@@ -181,3 +181,6 @@ sudo systemctl disable --now fr24feed
 
 ### Potential workaround losing network connectivity due to dhcpcd:
 * [[Raspbian dropping off the network potential workaround]]
+
+### Static IP address
+[[Static IP]]
