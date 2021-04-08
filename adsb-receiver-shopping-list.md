@@ -9,7 +9,7 @@
 See also the budget options which include antenna / coax / SDR in one package.
 
 ### Antenna choices:
-- https://store.adsbexchange.com/products/5-5dbi-1090-978-antenna
+- https://www.amazon.com/ADSBexchange-5-5dBi-N-Type-Female-Antenna/dp/B089Q4BVCB
 - https://vinnant.sk/store/product/col10905-s
 - https://vinnant.sk/store?productlist-search=&productlist-sort=created-desc&productlist-categories=1090mhz&productlist-itemcount=20
 - https://dpdproductions.com/collections/aviation-base-mobile-antennas/products/ads-b-vertical-outdoor-base-antenna
