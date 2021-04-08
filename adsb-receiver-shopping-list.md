@@ -13,6 +13,7 @@ See also the budget options which include antenna / coax / SDR in one package.
 - https://vinnant.sk/store/product/col10905-s
 - https://vinnant.sk/store?productlist-search=&productlist-sort=created-desc&productlist-categories=1090mhz&productlist-itemcount=20
 - https://dpdproductions.com/collections/aviation-base-mobile-antennas/products/ads-b-vertical-outdoor-base-antenna
+- https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectID=903729
 - https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
 
 
