@@ -9,11 +9,12 @@
 See also the budget options which include antenna / coax / SDR in one package.
 
 ### Antenna choices:
-- https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
 - https://store.adsbexchange.com/products/5-5dbi-1090-978-antenna
 - https://vinnant.sk/store/product/col10905-s
 - https://vinnant.sk/store?productlist-search=&productlist-sort=created-desc&productlist-categories=1090mhz&productlist-itemcount=20
 - https://dpdproductions.com/collections/aviation-base-mobile-antennas/products/ads-b-vertical-outdoor-base-antenna
+- https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
+
 
 #### do it yourself antennas:
 - Very good but not as easy to get right: https://www.mictronics.de/posts/G7RGQ-Antenna-1090MHz/
