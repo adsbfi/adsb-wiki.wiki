@@ -118,23 +118,21 @@ mkdir /tmp/fr24
 cd /tmp
 
 # slightly older version if you have issues with the current one:
-wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.25-3_armhf.deb
+wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.27-2_armhf.deb
 # or current version:
 wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.26-9_armhf.deb
 
 
 dpkg -x fr24.deb fr24
-sudo rm /usr/bin/fr24feed
-sudo cp fr24/usr/bin/fr24feed* /usr/bin
+sudo cp -f fr24/usr/bin/fr24feed* /usr/bin
 sudo wget -O /etc/systemd/system/fr24feed.service https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/fr24feed.service
 sudo systemctl enable fr24feed
+
+# Configure fr24feed (choose the settings as described below):
+
+sudo fr24feed --signup; sudo systemctl restart fr24feed
 ```
-Configure fr24feed:
-- choose the settings as described below:
-```
-sudo fr24feed --signup
-sudo systemctl restart fr24feed
-```
+
 Choose settings as follows (if not mentioned, it's up to you to decide)
 ```
 Would you like to use autoconfig (*yes*/no)$:
@@ -164,16 +162,20 @@ Step 6 - Please select desired logfile mode:
 0
 
 ```
-Rerun the last 2 lines to reconfigure fr24feed.
+* Reconfigure: as the initial configuration above:
+```
+sudo fr24feed --signup; sudo systemctl restart fr24feed
+```
 
 
-Check status / logs:
+
+* Check status / logs:
 ```
 sudo fr24feed-status
 sudo journalctl -u fr24feed --no-pager
 ```
 
-If you would like to stop feeding fr24, just disable the service as nothing is really installed in the typical sense (deleting the files isn't necessary)
+* Disabling / removing fr24feed:
 ```
 sudo systemctl disable --now fr24feed
 ```
