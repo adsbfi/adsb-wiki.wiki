@@ -52,7 +52,7 @@ https://github.com/wiedehopf/tar1090#multiple-instances
 
 ```
 /run/readsb tar1090
-/run/skyaware978 978
+/run/adsbexchange-978 978
 ```
 
 Using this as an instances file should give you a webinterface for 978 traffic at /978
