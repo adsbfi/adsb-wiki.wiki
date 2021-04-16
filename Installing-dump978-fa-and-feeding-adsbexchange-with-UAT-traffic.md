@@ -37,23 +37,18 @@ sudo systemctl restart dump978-fa
 ### Feed adsbexchange with the received traffic
 
 https://github.com/adsbxchange/adsbexchange-978
-If you already feed ADS-B/1090, you'll still need this in addition to the normal feed scripts for 1090.
+
+- If you already feed ADS-B/1090, you'll still need this in addition to the normal feed scripts for 1090.
+- will add webinterface at /ax978 using a tar1090 instance to show 978 traffic
+- to set the location for that use the command described in the link above
 
 ### graphs1090
 
 graphs1090 should add 4 978 graphs at the bottom of the page:
 https://github.com/wiedehopf/graphs1090#graphs1090
 
-Set the location in /etc/default/skyaware978 so that the range graph works (--lat 50.1234 --lon 20.4567)
+If you don't have /ax978 from feeding adsbexchange you'll need to set the location in /etc/default/skyaware978 so that the range graph works (--lat 50.1234 --lon 20.4567)
 
-### Separate non-FA display for 978 traffic:
-
-https://github.com/wiedehopf/tar1090#multiple-instances
-
-```
-/run/readsb tar1090
-/run/adsbexchange-978 978
-```
 
 Using this as an instances file should give you a webinterface for 978 traffic at /978
 
