@@ -40,6 +40,8 @@ Choose one: (readsb will install my version of readsb which is a derivative of d
 - somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
 - For the local map and the graphs to have all functions it's important to set the location as described in whichever of the links above you choose
 
+- ISSUES? Try a reboot and try again if it's not working. (there can be permission issue with the SDR when librtlsdr was installed the first time on the system)
+
 #### piaware sd-card users
 
 If you use a piaware sd-card image, don't do any of the steps above, all the stuff below should work the same.
