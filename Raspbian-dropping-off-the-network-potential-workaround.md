@@ -1,6 +1,6 @@
 There are several known issues that can cause dhcpcd to segfault.
 For whatever reason that will never make sense to me the service isn't configured to automatically restart after a segfault.
-Let's fix that:
+Let's fix that, just copy the following code block as one into your console:
 ```
 sudo mkdir -p /etc/systemd/system/dhcpcd.service.d
 sudo tee /etc/systemd/system/dhcpcd.service.d/restart.conf <<"EOF"
