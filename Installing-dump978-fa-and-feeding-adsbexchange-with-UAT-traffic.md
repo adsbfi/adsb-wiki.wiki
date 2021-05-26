@@ -13,10 +13,12 @@ A reboot will not do that.
 
 ### Reconfigure readsb / dump1090-fa to use serial 1090
 
+- for readsb:
 ```
 sudo sed -i -e 's/--device 0/--device 1090/' /etc/default/readsb
 sudo systemctl restart readsb
 ```
+- for dump1090-fa:
 ```
 sudo sed -i -e 's/--device 0/--device 1090/' /etc/default/dump1090-fa
 sudo systemctl restart dump1090-fa
