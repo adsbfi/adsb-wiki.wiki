@@ -70,13 +70,14 @@ Should get you MLAT results on your local map if there are ModeS aircraft withou
 Optional adsbexchange online map for your receiver (simple way to show someone else what you receive):
 - https://github.com/adsbxchange/adsbexchange-stats
 
-## 5. Graphs1090: Get some proper statistics (optional)
+## 5. Automatic gain optimization (optional, highly recommended)
+
+If you don't want to optimize gain manually, install this and it will slowly get to the right setting:
+https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
+
+## 6. Graphs1090: Get some proper statistics (optional)
 
 https://github.com/wiedehopf/graphs1090#graphs1090
-
-## 6. Automatic gain optimization (optional)
-
-https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
 
 ## 7. Other feed clients (optional)
 
