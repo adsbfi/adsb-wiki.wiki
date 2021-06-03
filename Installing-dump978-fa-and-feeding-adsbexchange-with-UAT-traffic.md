@@ -2,6 +2,10 @@
 
 ### Assign a serial to the SDRs
 
+```
+sudo apt install rtl-sdr
+```
+
 Unplug non 978 SDRs and use this command:
 ```sudo rtl_eeprom -s 978```
 
