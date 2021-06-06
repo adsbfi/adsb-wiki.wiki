@@ -35,6 +35,10 @@ See also the budget options which include antenna / coax / SDR in one package.
 - Green AirNav stick from here: https://www.radarbox24.com/store
 - RTL-SDR Blog V3 from here: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/ or here https://www.amazon.com/dp/B0129EBDS2
 
+### combo of antenna / coax / SDR, not bad
+
+- https://www.amazon.com/AirNav-Outdoor-Connector-RadarBox-FlightStick/dp/B07TZG3KMQ
+
 ### high performance SDR + LNA combo:
 - RTL-SDR Blog V3 from here: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/
 - or here https://www.amazon.com/dp/B0129EBDS2
