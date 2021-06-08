@@ -34,7 +34,8 @@ So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's
 
 
 ## 2. Decoder to talk to the SDR
-Choose one: (readsb will install my version of readsb which is a derivative of dump1090-fa, so if you ask me, use readsb but i'm biased)
+ONLY ONE decoder can use the SDR, choose one of the following:
+
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb (recommended by the author of this page)
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 - somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
