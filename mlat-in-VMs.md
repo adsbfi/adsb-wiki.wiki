@@ -3,7 +3,7 @@ Possible solutions will be listed here:
 
 
 ### proxmox
-General portmapping, doesn't seem to help:
+General portmapping, doesn't always fix the issue:
 - https://pve.proxmox.com/wiki/USB_physical_port_mapping
 
 
