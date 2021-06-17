@@ -1,8 +1,9 @@
 Welcome to adsb-wiki!
 
-* [[wiedehopf's projects]]
 
-* [[Raspbian-Lite:-ADS-B-receiver]]
+* [[Raspbian-Lite:-ADS-B-receiver]] (main components can be used on any architecture, not only RPi)
+
+* [[wiedehopf's projects]]
 
 * [[Debug commands]]
 
