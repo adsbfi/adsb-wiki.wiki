@@ -1,6 +1,6 @@
 ## Automatic method
 
-[[ Automatic-gain-optimization-for-dump1090-fa ]]
+[Automatic gain optimization](https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa)
 
 ## Manual method
 
