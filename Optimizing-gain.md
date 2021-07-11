@@ -4,7 +4,7 @@
 
 ## Manual method
 
-### on how to configure the gain for some common setups, see this page:
+### for the commands to change the gain for some common setups, see this page:
 
 [How to set gain](https://github.com/wiedehopf/adsb-wiki/wiki/how-to-set-gain)
 
