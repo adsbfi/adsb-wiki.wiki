@@ -6,7 +6,7 @@
 
 ### on how to configure the gain for some common setups, see this page:
 
-(how-to-set-gain)
+[How to set gain](https://github.com/wiedehopf/adsb-wiki/wiki/how-to-set-gain)
 
 
 ### Use this command to get the percentage of strong messages:
