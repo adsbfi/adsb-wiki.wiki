@@ -23,4 +23,6 @@ Welcome to adsb-wiki!
 
 * [[Building-readsb-from-source]]
 
+* https://github.com/wiedehopf/adsb-scripts/wiki/
+
 * See the sidebar on the right for other stuff
