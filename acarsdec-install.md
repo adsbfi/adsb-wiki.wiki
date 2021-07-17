@@ -3,7 +3,7 @@ Simple installer for acarsdec including a service that feeds acars.io
 
 ### Install
 ```
-wget -q -O /tmp/acarsdec-install.sh https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/acarsdec-install.sh
+wget -nv -O /tmp/acarsdec-install.sh https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/acarsdec-install.sh
 sudo bash /tmp/acarsdec-install.sh
 ```
 
