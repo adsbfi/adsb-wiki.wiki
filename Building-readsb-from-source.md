@@ -4,9 +4,10 @@
 
 ```
 sudo apt update
-sudo apt install -y git build-essential debhelper libusb-1.0-0-dev
-sudo apt install -y librtlsdr-dev pkg-config dh-systemd 
-sudo apt install -y libncurses5-dev zlib1g-dev
+sudo apt install --no-install-recommends --no-install-suggests -y \
+    git build-essential debhelper libusb-1.0-0-dev \
+    librtlsdr-dev librtlsdr0 \
+    libncurses5-dev zlib1g-dev zlib1g
 ```
 
 ## Compile and install readsb (wiedehopf fork)
@@ -17,7 +18,8 @@ rm /tmp/readsb -rf
 git clone --depth 1 https://github.com/wiedehopf/readsb.git -b stale
 cd readsb
 rm -f ../readsb_*.deb
-dpkg-buildpackage -b --build-profiles=rtlsdr --no-sign
+export DEB_BUILD_OPTIONS=noddebs
+dpkg-buildpackage -b -Prtlsdr -ui -uc -us
 sudo dpkg -i ../readsb_*.deb
 ```
 
