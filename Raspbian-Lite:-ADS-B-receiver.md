@@ -194,3 +194,10 @@ sudo systemctl disable --now fr24feed
 
 ### Static IP address
 [[Static IP]]
+
+
+### Pihole websites not working, fix:
+```
+echo 'server.modules += ("mod_alias")' | sudo tee /etc/lighttpd/external.conf
+sudo systemctl restart lighttpd
+```
