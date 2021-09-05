@@ -117,27 +117,11 @@ I'd recommend installing fr24 like this without using their debian package.
 If you have issues with the most recent version, use the wget line for the slightly older version.
 
 ```
-sudo apt update
-sudo apt install -y perl wget
-sudo apt remove -y fr24feed
-sudo adduser --system --no-create-home fr24
-sudo rm /tmp/fr24 -rf
-mkdir /tmp/fr24
-cd /tmp
+sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/fr24-nopackage.sh)"
+```
 
-# slightly older version if you have issues with the current one:
-wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.27-2_armhf.deb
-# or current version:
-wget -O fr24.deb https://repo-feed.flightradar24.com/rpi_binaries/fr24feed_1.0.26-9_armhf.deb
-
-
-dpkg -x fr24.deb fr24
-sudo cp -f fr24/usr/bin/fr24feed* /usr/bin
-sudo wget -O /etc/systemd/system/fr24feed.service https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/fr24feed.service
-sudo systemctl enable fr24feed
-
-# Configure fr24feed (choose the settings as described below):
-
+If it's no already configured, run this commands to configure:
+```
 sudo fr24feed --signup; sudo systemctl restart fr24feed
 ```
 
@@ -174,7 +158,6 @@ Step 6 - Please select desired logfile mode:
 ```
 sudo fr24feed --signup; sudo systemctl restart fr24feed
 ```
-
 
 
 * Check status / logs:
