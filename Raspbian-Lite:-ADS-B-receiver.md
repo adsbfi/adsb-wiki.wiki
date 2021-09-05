@@ -113,19 +113,17 @@ For a dual 1090 / 978 system add this stuff: https://github.com/wiedehopf/adsb-w
 
 ### 10. Feed FR24 (optional)
 
-I'd recommend installing fr24 like this without using their debian package.
-If you have issues with the most recent version, use the wget line for the slightly older version.
-
+- I'd recommend installing / updating fr24 like this without using their debian package:
 ```
 sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/fr24-nopackage.sh)"
 ```
 
-If it's no already configured, run this commands to configure:
+- Configuration using this command (not necessary when updating):
 ```
 sudo fr24feed --signup; sudo systemctl restart fr24feed
 ```
 
-Choose settings as follows (if not mentioned, it's up to you to decide)
+- Choose settings as follows (if not mentioned, it's up to you to decide)
 ```
 Would you like to use autoconfig (*yes*/no)$:
 no
@@ -154,19 +152,15 @@ Step 6 - Please select desired logfile mode:
 0
 
 ```
-* Reconfigure: as the initial configuration above:
-```
-sudo fr24feed --signup; sudo systemctl restart fr24feed
-```
+- If your tar1090 / dump1090-fa map is no longer working, you've done the configuration wrong, the easiest way to fix this is run one of the automatic scripts further up on this page to install readsb / dump1090-fa, they will fix up the configuratin.
 
-
-* Check status / logs:
+- Check status / logs:
 ```
 sudo fr24feed-status
 sudo journalctl -u fr24feed --no-pager
 ```
 
-* Disabling / removing fr24feed:
+- Disabling / removing fr24feed:
 ```
 sudo systemctl disable --now fr24feed
 ```
