@@ -33,11 +33,9 @@ So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's
  `sudo apt remove rsyslog -y`
 
 
-## 2. Decoder to talk to the SDR
-ONLY ONE decoder can use the SDR, choose one of the following:
+## 2. Decoder to talk to the SDR (dump1090, readsb are ADS-B decoders)
 
-- https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb (recommended by the author of this page)
-- https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
+- https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
 - somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
 - For the local map and the graphs to have all functions it's important to set the location as described in whichever of the links above you choose
 
