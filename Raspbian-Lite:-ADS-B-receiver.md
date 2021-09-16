@@ -94,7 +94,7 @@ The planefinder feed client usually doesn't interfere, same as always: don't ins
 ### 8. Feed Flightaware (optional)
 
 ```
-wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_4.0_all.deb
+wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_6.1_all.deb
 sudo dpkg -i /tmp/piaware-repo.deb
 sudo apt update
 sudo apt install piaware
