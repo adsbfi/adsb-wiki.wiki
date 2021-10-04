@@ -25,7 +25,8 @@ See also the budget options which include antenna / coax / SDR in one package.
 ### Coax cable:
 - https://amzn.to/31xFkDM (US Amazon)
 - LMR400 for runs longer than 5m/15ft
-- LMR240 or H155 for runs for shorter runs (LMR400 is still better)
+- LMR240 for runs for shorter runs (or up to 8m / 25ft if LMR400 is too pricey / too bulky)
+- H155 for runs shorter than 5m / 15ft, LMR240 is superior but H155 is also ok
 - MPD coax: https://usacoax.com/
 - https://vinnant.sk/store?productlist-search=&productlist-sort=created-desc&productlist-categories=cables&productlist-itemcount=20
 
