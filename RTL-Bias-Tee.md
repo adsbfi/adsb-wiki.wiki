@@ -16,7 +16,7 @@ The scripts roughly follow the method outlined here:
 
 ## Script for dump978-fa
 
-Enable bias-tee while readsb/dump1090-fa service is running:
+Enable bias-tee while dump978-fa service is running:
 ```
 curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/biastee-enable-978.sh | sudo bash
 ```
