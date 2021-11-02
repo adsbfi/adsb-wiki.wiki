@@ -7,31 +7,37 @@ If you don't have the required hardware yet have a look at this shopping list: h
 
 ## 1. Get Raspberry Pi OS Lite / Raspbian Lite and image to the sd-card
 
-Use the Raspberry Pi Imager:
-- https://www.raspberrypi.org/software/ (In the imager select Raspberry Pi OS (other) --> Raspberry Pi OS Lite)
+Use the Raspberry Pi Imager to overwrite the sd-card with Raspbian Lite:
+- https://www.raspberrypi.com/documentation/computers/getting-started.html#using-raspberry-pi-imager
+- Place the sd-card in your sd-card reader (probably needs the included micro-sd-card to sd-card adapter)
+- Start the imaging process using the RPi imager or another image writing tool
 
-Or download Raspberry Pi OS Lite and write it to the sd-card with your preferred application:
-- https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-32-bit
-
-If you need extra hints, check the install / imaging guide:
-- https://www.raspberrypi.org/documentation/installation/installing-images/README.md
-
-Configuration without connectin a monitor / keyboard to the RPi:
+Configuration without connecting a monitor / keyboard to the RPi:
 - Remove the sd-card and connect it again to your computer
-- Then configure using text files on the visible partition, for details see these 2 links:
-- https://www.raspberrypi.org/documentation/configuration/wireless/headless.md
-- https://www.raspberrypi.org/documentation/remote-access/ssh/ (skip to point 3. on that page)
-
-On first boot after writing the sd-card image it can take up to 5 minutes for the Raspberry Pi to initialize.
-This is usually finished once the green LED stops blinking as much. (technical detail: the main partition is enlarged which can take some time)
-
-Now connect via SSH and log in with user pi and password raspberry. It's advisable to change the password by typing the command `passwd`.
+- Find the boot drive (partition), it should have a file called config.txt and a bunch of others
+- Create a file called ssh (new text file works fine), no need for any content
+- Download this wpa-supplicant.conf and save it to the sd-card boot drive (partition): https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/wpa-supplicant.conf
+- Edit the country, wifi name and password (make sure not to delete the quotation marks, some editors will replace them with fancy quotes that won't work)
+- If you need more information on the above two steps, see some more info in this link: https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi
+- Place the sd-card in the RPi, power up the system and wait 5 minutes
+- Find the IP address of the pi (https://www.raspberrypi.com/documentation/computers/remote-access.html#introduction-to-remote-access)
+- Connect using an SSH client and log in with user pi and password raspberry, see the following two links depending on your operating system:
+- https://www.raspberrypi.com/documentation/computers/remote-access.html#secure-shell-from-windows-10
+- https://www.raspberrypi.com/documentation/computers/remote-access.html#secure-shell-from-linux-or-mac-os
+- It's advisable to change the password by typing the command `passwd`.
 
 All logs you need should be available via journalctl and are stored in memory / lost on reboot.
 So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's not really needed:
 
  `sudo apt remove rsyslog -y`
 
+#### Using a different system like a laptop with Ubuntu or an pi24 image
+
+- The imaging part, booting the system and connecting via SSH is up to you in this case
+- Most stuff mentioned here should work similar
+- Feeding sites besides adsbexchange using a laptop is more complicated and can't be described here
+- graphs1090 and all the other utilities maintained by wiedehopf should work on all Debian based Linux systems
+- if you run a non Debian based Linux, some stuff probably won't work, the scripts for installing readsb and feeding adsbexchange should work on CentOS as well
 
 ## 2. Decoder to talk to the SDR (dump1090, readsb are ADS-B decoders)
 
@@ -41,11 +47,6 @@ So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's
 
 - ISSUES? Try a reboot and try again if it's not working. (there can be permission issue with the SDR when librtlsdr was installed the first time on the system)
 
-#### piaware sd-card users
-
-If you use a piaware sd-card image, don't do any of the steps above, all the stuff below should work the same.
-Obviously the steps to feed FA aren't relevant any more as that's already happening.
-978 will work a bit different.
 
 #### Airspy users ONLY
 
