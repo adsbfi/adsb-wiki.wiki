@@ -32,6 +32,12 @@ grep mod_setenv /etc/lighttpd/ -rnT
 sudo journalctl --no-pager -u dump1090-fa
 ```
 
+### readsb
+
+```
+sudo journalctl --no-pager -u readsb
+```
+
 ### dump978-fa
 
 ```
