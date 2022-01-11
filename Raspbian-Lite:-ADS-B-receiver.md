@@ -124,7 +124,7 @@ sudo fr24feed --signup; sudo systemctl restart fr24feed
 
 - Choose settings as follows (if not mentioned, it's up to you to decide)
 ```
-Would you like to use autoconfig (*yes*/no)$:
+Would you like to use autoconfig $:
 no
 
 Step 4.1 - Receiver selection:
@@ -135,7 +135,7 @@ Step 4.2 - Please select connection type:
 Enter your connection type (1-2)$:
 1
 
-Step 4.3A - Please enter your receiver's IP address/hostname (127.0.0.1 means this computer, use 127.0.0.1, don't use the local network IP)
+Step 4.3A - Please enter your receiver's IP address/hostname (127.0.0.1 is correct for everyone, means same computer)
 127.0.0.1
 
 Step 4.3B - Please enter your receiver's data port number
