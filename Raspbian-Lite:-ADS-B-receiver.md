@@ -95,11 +95,14 @@ The planefinder feed client usually doesn't interfere, same as always: don't ins
 ### 8. Feed Flightaware (optional)
 
 ```
+sudo apt-get purge piaware-repository
+sudo rm /etc/apt/sources.list.d/piaware-*.list
 wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_6.1_all.deb
 sudo dpkg -i /tmp/piaware-repo.deb
 sudo apt update
 sudo apt install piaware
 ```
+
 
 Once you are receiving aircraft on your local map for a couple of minutes, you can link it to your account if you're into that: https://flightaware.com/adsb/piaware/claim
 
