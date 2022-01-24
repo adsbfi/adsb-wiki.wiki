@@ -1,4 +1,4 @@
-And before anyone starts arguing that a fan is useless if it’s in an enclosed space, some thermodynamic hints:
+### Why a fan is beneficial in sealed outdoor enclosure
 
 - Heat moves due to temperature difference
 - to move heat outside the enclosure, the walls of the enclosure need to be hotter than the outside
