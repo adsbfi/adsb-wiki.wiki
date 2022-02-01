@@ -116,6 +116,7 @@ For a dual 1090 / 978 system add this stuff: https://github.com/wiedehopf/adsb-w
 ### 10. Feed FR24 (optional)
 
 - I'd recommend installing / updating fr24 like this without using their debian package:
+- (fr24feed package autoupdate has broken receivers on multiple occasions in the past, my install script only uses the binary from them and removes the autoupdater and scripting that is not necessary if you run a standalone decoder)
 ```
 sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/fr24-nopackage.sh)"
 ```
