@@ -94,13 +94,17 @@ The planefinder feed client usually doesn't interfere, same as always: don't ins
 
 ### 8. Feed Flightaware (optional)
 
+The steps below may look redundant, they are NOT. (there are issues with removing config files and them being not installed)
+Execute all of them!
 ```
-sudo apt-get purge piaware-repository
-sudo rm /etc/apt/sources.list.d/piaware-*.list
+sudo apt purge -y piaware-repository
+sudo rm -f /etc/apt/sources.list.d/piaware-*.list
 wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_6.1_all.deb
 sudo dpkg -i /tmp/piaware-repo.deb
+sudo apt purge -y piaware-repository
+sudo dpkg -i /tmp/piaware-repo.deb
 sudo apt update
-sudo apt install piaware
+sudo apt install -y piaware
 ```
 
 
