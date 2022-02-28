@@ -52,7 +52,7 @@ So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's
 
 After installing the decoder of your choice, run airspy-conf: https://github.com/wiedehopf/airspy-conf#airspy-conf
 
-#### rtl-sdr v3 bias-t
+#### rtl-sdr v3 bias-t biastee
 
 If you need to enable the bias-t on the rtl-sdr v3 SDR, try this: https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
 
