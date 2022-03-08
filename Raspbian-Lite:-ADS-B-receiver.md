@@ -43,10 +43,14 @@ So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's
 
 - https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
 - somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
-- For the local map and the graphs to have all functions it's important to set the location as described in whichever of the links above you choose
+
 
 - ISSUES? Try a reboot and try again if it's not working. (there can be permission issue with the SDR when librtlsdr was installed the first time on the system)
 
+### 2.1 Set location
+
+- For the local map and the graphs to have all functions it's important to set the location as described in whichever decoder you're using
+- After the automatic install of readsb you can use: sudo readsb-set-location 50.12344 10.23429
 
 #### Airspy users ONLY
 
