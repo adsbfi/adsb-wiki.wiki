@@ -45,7 +45,8 @@ Synchronisation can be checked here: http://adsbx.org/sync
 
 adsbexchange would appreciate if you would generate an UUID for the above clients to use, but it's not required at least for now:
 ```
-sudo uuidgen > /boot/adsbx-uuid
+sudo mkdir -p /usr/local/share/adsbexchange
+cat /proc/sys/kernel/random/uuid | sudo tee /usr/local/share/adsbexchange/adsbx-uuid
 ```
 File location is hard-coded for the moment in mlat-client, for readsb there is the option --uuid-file /usr/local/share/whatever.uuid
 
