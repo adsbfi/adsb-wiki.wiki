@@ -15,3 +15,13 @@ Issue the following command ESXi host to switch back to the legacy USB driver wh
 ```
 esxcli system module set -m=vmkusb -e=FALSE
 ```
+
+### Virtual Box
+
+```
+Changed the system chipset to ICH9
+Unchecked the Hardware Clock in UTC Time box (probably doesn’t matter)
+Set the USB controller to 3.0 (xHCI)
+```
+Source is this forum post:
+https://discussions.flightaware.com/t/mlat-on-virtualbox-success/77331
