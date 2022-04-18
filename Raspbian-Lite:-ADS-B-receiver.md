@@ -1,4 +1,5 @@
 **Most of this guide also works on other Debian / Ubuntu systems:**
+- ADS-B Exchange will work on any architecture 
 - FA / FR24 will only run on a Raspberry Pi (there are ways around this but this guide doesn't cover that)
 
 If you don't have the required hardware yet have a look at this shopping list: https://github.com/wiedehopf/adsb-wiki/wiki/adsb-receiver-shopping-list
