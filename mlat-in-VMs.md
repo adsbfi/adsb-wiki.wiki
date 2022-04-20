@@ -7,6 +7,8 @@ General portmapping, use the usb3=yes command line option or the USB3 checkbox:
 - https://pve.proxmox.com/wiki/USB_physical_port_mapping
 - https://manjaro.site/how-to-passthrough-usb-disk-to-a-virtual-machine-in-proxmox-6-2/
 
+Despite that, this doesn't always work.
+No known solution in that case.
 
 ### ESXI
 
