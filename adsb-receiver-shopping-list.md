@@ -29,6 +29,7 @@ See also the budget options which include antenna / coax / SDR in one package.
 - H155 for runs shorter than 5m / 15ft, LMR240 is superior but H155 is also ok
 - MPD coax: https://usacoax.com/
 - https://vinnant.sk/store?productlist-search=&productlist-sort=created-desc&productlist-categories=cables&productlist-itemcount=20
+- https://www.amazon.de/dp/B07S8V44VK
 
 ### USB rtl-sdr compatible receiver choices:
 - Blue FA pro stick from here: https://www.amazon.com/dp/B01M7REJJW
