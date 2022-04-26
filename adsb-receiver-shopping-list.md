@@ -45,6 +45,8 @@ See also the budget options which include antenna / coax / SDR in one package.
 - or here https://www.amazon.com/dp/B0129EBDS2
 - triple filtered LNA from here: https://www.amazon.com/Performance-Triple-Amplifier-RTL-SDR-Blog/dp/B078TBG4H8
 - or here: https://www.rtl-sdr.com/product/rtl-sdr-blog-ads-b-triple-filtered-lna-bias-tee-powered/
+- OR filtered LNA from uputronics: https://store.uputronics.com/index.php?route=product/product&path=59&product_id=50
+- OR filtered LNA from uputronics, US shop: https://v3.airspy.us/product/upu-fp1090s/
 - requires enabling the biastee (https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee)
 
 ### LNA for 978 and 1090, good for use with the adsbexchange dual band antenna
