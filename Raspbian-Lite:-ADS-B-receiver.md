@@ -128,6 +128,7 @@ For a dual 1090 / 978 system add this stuff: https://github.com/wiedehopf/adsb-w
 
 - I'd recommend installing / updating fr24 like this without using their debian package:
 - (fr24feed package autoupdate has broken receivers on multiple occasions in the past, my install script only uses the binary from them and removes the autoupdater and scripting that is not necessary if you run a standalone decoder)
+- FR24 MLAT doesn't work on the raspberry pi, they recommend disabling it
 ```
 sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/fr24-nopackage.sh)"
 ```
@@ -140,6 +141,9 @@ sudo fr24feed --signup; sudo systemctl restart fr24feed
 - Choose settings as follows (if not mentioned, it's up to you to decide)
 ```
 Would you like to use autoconfig $:
+no
+
+Step 1.3 - Would you like to participate in MLAT calculations? (yes/no)$:
 no
 
 Step 4.1 - Receiver selection:
@@ -166,7 +170,7 @@ Step 6 - Please select desired logfile mode:
 0
 
 ```
-- If your tar1090 / dump1090-fa map is no longer working, you've done the configuration wrong, the easiest way to fix this is run one of the automatic scripts further up on this page to install readsb / dump1090-fa, they will fix up the configuratin.
+- If your tar1090 / dump1090-fa map is no longer working, you've done the configuration wrong, the easiest way to fix this is run one of the automatic scripts further up on this page to install readsb / dump1090-fa, they will fix up the configuration.
 
 - Check status / logs:
 ```
