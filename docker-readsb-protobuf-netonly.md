@@ -1,3 +1,4 @@
+```yaml
   readsb:
     image: ghcr.io/sdr-enthusiasts/docker-readsb-protobuf:latest
     tty: true
@@ -21,3 +22,4 @@
     tmpfs:
       - /run/readsb:size=64M
       - /var/log:size=32M
+```
