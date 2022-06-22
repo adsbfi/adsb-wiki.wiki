@@ -150,7 +150,7 @@ no
 
 Step 4.1 - Receiver selection:
 Enter your receiver type (1-7)$:
-4 (yes really, no it doesn't matter what receiver you're actually running, this is for connecting to readsb, the decoder at the top of this guide)
+4 (yes really, no it doesn't matter what receiver you're actually running, this means a beast protocol connection to readsb, the decoder at the top of this guide)
 
 Step 4.2 - Please select connection type:
 Enter your connection type (1-2)$:
