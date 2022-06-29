@@ -150,11 +150,11 @@ no
 
 Step 4.1 - Receiver selection:
 Enter your receiver type (1-7)$:
-4 (yes really, no it doesn't matter what receiver you're actually running, this means a beast protocol connection to readsb, the decoder at the top of this guide)
+4 (ModeS Beast ... yes really, no it doesn't matter what receiver you're actually running, this means a beast protocol connection to readsb, the decoder at the top of this guide)
 
 Step 4.2 - Please select connection type:
 Enter your connection type (1-2)$:
-1
+1 (Network ... yes really, it will connect to the decoder at the top of this guide using local loopback)
 
 Step 4.3A - Please enter your receiver's IP address/hostname (127.0.0.1 is correct for everyone, means same computer)
 127.0.0.1
