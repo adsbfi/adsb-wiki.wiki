@@ -12,21 +12,17 @@ You might be interested in how all of this works, consider giving this a read: h
 Use the Raspberry Pi Imager to overwrite the sd-card with Raspbian Lite:
 - https://www.raspberrypi.com/documentation/computers/getting-started.html#using-raspberry-pi-imager
 - Place the sd-card in your sd-card reader (probably needs the included micro-sd-card to sd-card adapter)
+- Configure WiFi if you want to use that
+- Add a user account / password
+- Enable SSH
 - Start the imaging process using the RPi imager or another image writing tool
 
-Configuration without connecting a monitor / keyboard to the RPi:
-- Remove the sd-card and connect it again to your computer
-- Find the boot drive (partition), it should have a file called config.txt and a bunch of others
-- Create a file called ssh (new text file works fine), no need for any content
-- Download this wpa-supplicant.conf and save it to the sd-card boot drive (partition): https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/wpa-supplicant.conf
-- Edit the country, wifi name and password (make sure not to delete the quotation marks, some editors will replace them with fancy quotes that won't work)
-- If you need more information on the above two steps, see some more info in this link: https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi
+Sd-card is ready, get the pi up and running:
 - Place the sd-card in the RPi, power up the system and wait 5 minutes
 - Find the IP address of the pi (https://www.raspberrypi.com/documentation/computers/remote-access.html#introduction-to-remote-access)
 - Connect using an SSH client and log in with user pi and password raspberry, see the following two links depending on your operating system:
 - https://www.raspberrypi.com/documentation/computers/remote-access.html#secure-shell-from-windows-10
 - https://www.raspberrypi.com/documentation/computers/remote-access.html#secure-shell-from-linux-or-mac-os
-- It's advisable to change the password by typing the command `passwd`.
 
 All logs you need should be available via journalctl and are stored in memory / lost on reboot.
 So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's not really needed:
