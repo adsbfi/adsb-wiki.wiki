@@ -181,6 +181,14 @@ sudo journalctl -u fr24feed --no-pager
 sudo systemctl disable --now fr24feed
 ```
 
+### 10. Other feed clients
+
+If you're gonna install any other feed clients, NEVER select DVB-T / USB / SDR input.
+Your SDR is already being used by readsb, the decoder, it can't be used by some other software at the same time.
+Instead configure a 'network mode' or 'network input' and point them at 127.0.0.1:30005 (host 127.0.0.1 is the address for the current computer, 30005 is the port for the beast protocol, if the feed client needs AVR use port 30002 instead).
+
+In case anything stops working, just rerun the install for the readsb decoder, i've designed the install script to fix common configuration errors with other feed clients.
+
 
 ### Potential workaround losing network connectivity due to dhcpcd:
 * [[Raspbian dropping off the network potential workaround]]
