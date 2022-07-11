@@ -103,10 +103,8 @@ URL=""
 grep -qs -e buster /etc/os-release && URL="https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_6.1_all.deb"
 grep -qs -e bullseye /etc/os-release && URL="https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_7.1_all.deb"
 wget -O /tmp/piaware-repo.deb "$URL"
-sudo apt purge -y piaware-repository
+sudo apt purge -y piaware-repository &>/dev/null
 sudo rm -f /etc/apt/sources.list.d/piaware-*.list
-sudo dpkg -i /tmp/piaware-repo.deb
-sudo apt purge -y piaware-repository
 sudo dpkg -i /tmp/piaware-repo.deb
 sudo apt update
 sudo apt install -y piaware
