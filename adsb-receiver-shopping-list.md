@@ -18,7 +18,7 @@ See also the budget options which include antenna / coax / SDR in one package.
 
 
 #### do it yourself antennas:
-- Very good but not as easy to get right: https://www.mictronics.de/posts/G7RGQ-Antenna-1090MHz/
+- Very good but not as easy to get right: https://www.mictronics.de/posts/G7RGQ-Antenna-1090MHz
 - Best first DIY antenna: https://discussions.flightaware.com/t/quick-spider-no-soldering-no-connector/19181
 - Improving the common whip antenna: https://discussions.flightaware.com/t/how-to-improve-performance-of-whip-antenna-of-dvb-t/17325/25?u=wiedehopf
 
