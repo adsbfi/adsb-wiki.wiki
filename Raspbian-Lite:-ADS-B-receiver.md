@@ -179,7 +179,7 @@ sudo journalctl -u fr24feed --no-pager
 sudo systemctl disable --now fr24feed
 ```
 
-### 10. Other feed clients
+### 11. Other feed clients
 
 If you're gonna install any other feed clients, NEVER select DVB-T / USB / SDR input.
 Your SDR is already being used by readsb, the decoder, it can't be used by some other software at the same time.
