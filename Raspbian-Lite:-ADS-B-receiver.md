@@ -188,7 +188,7 @@ Instead configure a 'network mode' or 'network input' and point them at 127.0.0.
 In case anything stops working, just rerun the install for the readsb decoder, i've designed the install script to fix common configuration errors with other feed clients.
 
 
-### Potential workaround losing network connectivity due to dhcpcd:
+### Potential workaround losing network connectivity due to dhcpcd / wifi fix:
 * [[Raspbian dropping off the network potential workaround]]
 
 ### Static IP address
