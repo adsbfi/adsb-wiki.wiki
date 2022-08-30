@@ -117,6 +117,8 @@ See also: https://flightaware.com/adsb/piaware/install
 
 If you're keen on keeping your stats, you'll have to use the feeder-id from the stats page you want to keep and configure piaware to use that id: https://discussions.flightaware.com/t/for-beginners-how-to-get-back-existing-station-number-in-a-fresh-install/30981/
 
+Note that anything but armhf is not supported by flightaware. (Unsupported: aarch64, x86_64 (amd64) .....)
+
 ### 9. 978 / UAT (only used in the USA)
 For a dual 1090 / 978 system add this stuff: https://github.com/wiedehopf/adsb-wiki/wiki/Installing-dump978-fa-and-feeding-adsbexchange-with-UAT-traffic
 
@@ -128,6 +130,8 @@ For a dual 1090 / 978 system add this stuff: https://github.com/wiedehopf/adsb-w
 ```
 sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/fr24-nopackage.sh)"
 ```
+
+Note that anything but armhf is not supported by fr24. (Unsupported: aarch64, x86_64 (amd64) .....)
 
 - Configuration using this command (not necessary when updating):
 ```
