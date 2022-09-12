@@ -204,3 +204,13 @@ In case anything stops working, just rerun the install for the readsb decoder, i
 echo 'server.modules += ("mod_alias")' | sudo tee /etc/lighttpd/external.conf
 sudo systemctl restart lighttpd
 ```
+
+### Disabling IPv6 (for IPv6 issues)
+```
+sudo cat >/etc/sysctl.d/08-disable-ipv6.conf <<EOF
+# disable IPv6
+#
+net.ipv6.conf.all.disable_ipv6 = 1
+EOF
+sudo reboot
+```
