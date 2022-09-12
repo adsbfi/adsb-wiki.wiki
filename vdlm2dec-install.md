@@ -5,6 +5,7 @@ Simple installer for vdlm2dec including a service that feeds acars.io
 ```
 wget -nv -O /tmp/vdlm2dec-install.sh https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/vdlm2dec/install.sh
 sudo bash /tmp/vdlm2dec-install.sh
+sudo reboot
 ```
 
 ### Configuration
