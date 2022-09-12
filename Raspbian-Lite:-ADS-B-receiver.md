@@ -207,7 +207,7 @@ sudo systemctl restart lighttpd
 
 ### Disabling IPv6 (for IPv6 issues)
 ```
-sudo cat >/etc/sysctl.d/08-disable-ipv6.conf <<EOF
+sudo tee /etc/sysctl.d/08-disable-ipv6.conf <<EOF
 # disable IPv6
 #
 net.ipv6.conf.all.disable_ipv6 = 1
