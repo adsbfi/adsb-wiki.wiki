@@ -50,7 +50,10 @@ So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's
 ### 2.1 Set location
 
 - For the local map and the graphs to have all functions it's important to set the location as described in whichever decoder you're using
-- After the automatic install of readsb you can use: `sudo readsb-set-location 50.12344 10.23429`
+- After the automatic install of readsb you can use:
+```
+sudo readsb-set-location 50.12344 10.23429
+```
 
 #### Airspy users ONLY
 
