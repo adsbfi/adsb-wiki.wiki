@@ -9,6 +9,8 @@ You might be interested in how all of this works, consider giving this a read: h
 
 ## 1. Get Raspberry Pi OS Lite / Raspbian Lite and image to the sd-card
 
+This guide also works with other Raspbian images, but there is really no need for a graphical interface.
+
 Use the Raspberry Pi Imager to overwrite the sd-card with Raspbian Lite:
 - https://www.raspberrypi.com/documentation/computers/getting-started.html#using-raspberry-pi-imager
 - Place the sd-card in your sd-card reader (probably needs the included micro-sd-card to sd-card adapter)
