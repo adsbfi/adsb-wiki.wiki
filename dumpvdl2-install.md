@@ -19,7 +19,7 @@ To activate the settings, restart the service:
 sudo systemctl restart dumpvdl2
 ```
 
-### Check the log for errors and follow along with received messages
+### Check the log for errors
 ```
 sudo journalctl -ef -u dumpvdl2
 
