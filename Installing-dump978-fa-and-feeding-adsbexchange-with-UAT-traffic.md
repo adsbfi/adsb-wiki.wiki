@@ -32,7 +32,7 @@ sudo systemctl restart dump1090-fa
 ### Install dump978-fa
 
 ```
-curl -o repo.deb http://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_3.8.1_all.deb
+curl -o repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/f/flightaware-apt-repository/flightaware-apt-repository_1.1_all.deb
 sudo dpkg -i repo.deb
 sudo apt update
 sudo apt install -y dump978-fa
