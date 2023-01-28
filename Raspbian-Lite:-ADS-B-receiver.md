@@ -105,8 +105,7 @@ The steps below may look redundant, they are NOT. (there are issues with removin
 Execute all of them!
 ```
 URL=""
-grep -qs -e buster /etc/os-release && URL="https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_6.1_all.deb"
-grep -qs -e bullseye /etc/os-release && URL="https://flightaware.com/adsb/piaware/files/packages/pool/piaware/p/piaware-support/piaware-repository_7.1_all.deb"
+dpkg --print-architecture | grep -qs -e armhf && URL="https://flightaware.com/adsb/piaware/files/packages/pool/piaware/f/flightaware-apt-repository/flightaware-apt-repository_1.1_all.deb"
 wget -O /tmp/piaware-repo.deb "$URL"
 sudo apt purge -y piaware-repository &>/dev/null
 sudo rm -f /etc/apt/sources.list.d/piaware-*.list
