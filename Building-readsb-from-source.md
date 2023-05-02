@@ -81,5 +81,5 @@ sudo systemctl restart readsb
 ### Blacklist kernel drivers (shouldn't be required, sometimes useful)
 
 ```
-echo -e 'blacklist rtl2832\nblacklist dvb_usb_rtl28xxu\nblacklist rtl8192cu\nblacklist rtl8xxxu\n' | sudo tee /etc/modprobe.d/blacklist-rtl-sdr.conf
+echo -e 'blacklist rtl2832\nblacklist dvb_usb_rtl28xxu\n' | sudo tee /etc/modprobe.d/blacklist-rtl-sdr.conf
 ```
