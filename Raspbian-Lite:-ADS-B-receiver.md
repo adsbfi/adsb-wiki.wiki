@@ -124,7 +124,7 @@ Note that anything but armhf is not supported by flightaware. (Unsupported: aarc
 
 ### 9. 978 / UAT (only used in the USA)
 For a dual 1090 / 978 system add this stuff:
-https://github.com/wiedehopf/adsb-wiki/wiki/Dual-1090---978-setup
+https://github.com/wiedehopf/adsb-wiki/wiki/Dual-1090-978-setup
 
 ### 10. Feed FR24 (optional)
 
