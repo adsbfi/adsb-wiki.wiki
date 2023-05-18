@@ -34,7 +34,7 @@ dpkg --print-architecture | grep -qs -e armhf && URL="https://flightaware.com/ad
 wget -O /tmp/piaware-repo.deb "$URL"
 sudo dpkg -i piaware-repo.deb
 sudo apt update
-sudo apt install -y dump978-fa
+sudo apt install -y dump978-fa soapysdr-module-rtlsdr
 sudo sed -i -e 's/RECEIVER_OPTIONS.*/RECEIVER_OPTIONS="--sdr-gain 43.9 --sdr driver=rtlsdr,serial=978 --format CS8"/' /etc/default/dump978-fa
 sudo systemctl restart dump978-fa
 ```
