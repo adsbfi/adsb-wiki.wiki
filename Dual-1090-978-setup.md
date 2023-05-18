@@ -45,16 +45,15 @@ sudo systemctl restart dump978-fa
 sudo sed -i -e 's/NET_OPTIONS="--net /NET_OPTIONS="--net-connector 127.0.0.1,30978,uat_in --net/' /etc/default/readsb
 ```
 
+As an alternative for combined 1090/978 traffic (only affects webinterface)
+https://github.com/wiedehopf/tar1090#configuration-optional
+
 
 ### graphs1090
 
 graphs1090 should add 4 978 graphs at the bottom of the page:
 https://github.com/wiedehopf/graphs1090#graphs1090
 
-If you don't have /ax978 from feeding adsbexchange you'll need to set the location in /etc/default/skyaware978 so that the range graph works (--lat 50.1234 --lon 20.4567)
+You'll need to set the location in /etc/default/skyaware978 so that the range graph works (--lat 50.1234 --lon 20.4567)
 
-
-Using this as an instances file should give you a webinterface for 978 traffic at /978
-
-In addition or as an alternative for combined 1090/978 traffic:
-https://github.com/wiedehopf/tar1090#configuration-optional
+If the graphs don't show, try rerunning the graphs1090 install (no uninstall necessary).
