@@ -39,6 +39,13 @@ sudo sed -i -e 's/RECEIVER_OPTIONS.*/RECEIVER_OPTIONS="--sdr-gain 43.9 --sdr dri
 sudo systemctl restart dump978-fa
 ```
 
+### Add UAT traffic to readsb / tar1090
+
+```
+sudo sed -i -e 's/NET_OPTIONS="--net /NET_OPTIONS="--net-connector 127.0.0.1,30978,uat_in --net/' /etc/default/readsb
+```
+
+
 ### graphs1090
 
 graphs1090 should add 4 978 graphs at the bottom of the page:
