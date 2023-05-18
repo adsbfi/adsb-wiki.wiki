@@ -1,5 +1,3 @@
-## Don't use this guide for the adsbx image!
-
 ### Assign a serial to the SDRs
 
 ```
@@ -40,14 +38,6 @@ sudo apt install -y dump978-fa
 sudo sed -i -e 's/RECEIVER_OPTIONS.*/RECEIVER_OPTIONS="--sdr-gain 43.9 --sdr driver=rtlsdr,serial=978 --format CS8"/' /etc/default/dump978-fa
 sudo systemctl restart dump978-fa
 ```
-
-### Feed adsbexchange with the received traffic
-
-https://github.com/adsbxchange/adsbexchange-978
-
-- If you already feed ADS-B/1090, you'll still need this in addition to the normal feed scripts for 1090.
-- will add webinterface at /ax978 using a tar1090 instance to show 978 traffic
-- to set the location for that use the command described in the link above
 
 ### graphs1090
 
