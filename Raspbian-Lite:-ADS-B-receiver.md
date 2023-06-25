@@ -1,11 +1,10 @@
 **Most of this guide also works on other Debian / Ubuntu systems:**
-- ADS-B Exchange feed will work on any architecture 
+- Most feeds will work on any architecture 
 - FA / FR24 feed will only run on a Raspberry Pi (there are ways around this but this guide doesn't cover that)
 - If you're not using Raspbian but have installed Debian / Ubuntu, start with point 2 to install the decoder
-
-If you don't have the required hardware yet have a look at this shopping list: https://github.com/wiedehopf/adsb-wiki/wiki/adsb-receiver-shopping-list
-
-You might be interested in how all of this works, consider giving this a read: https://github.com/wiedehopf/adsb-wiki/wiki/How-does-ADS-B-Exchange-work%3F
+- If you don't have the required hardware yet have a look at this shopping list: https://github.com/wiedehopf/adsb-wiki/wiki/adsb-receiver-shopping-list
+- If you have questions see if anyone will answer on this discord: https://discord.gg/DxU4VG37JS
+- If you would rather use docker than shell scripts: https://sdr-enthusiasts.gitbook.io/ads-b/ /  https://discord.gg/sTf9uYF
 
 ## 1. Get Raspberry Pi OS Lite / Raspbian Lite and image to the sd-card
 
