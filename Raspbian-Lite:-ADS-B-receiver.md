@@ -73,7 +73,6 @@ https://github.com/wiedehopf/tar1090#tar1090
 ## 4. Feed sites of your choice using tar1090 / readsb global interface developed mostly by the author of this howto (recommended :) )
 
 - https://globe.adsb.lol/ https://github.com/adsblol/feed#bare-metal-install (don't do the docker stuff unless you're into that)
-- https://globe.adsb.fi/ https://github.com/adsbfi/adsb-fi-scripts#adsbfi-feed-client
 - https://globe.adsbexchange.com/ https://github.com/ADSBexchange/feedclient (some mixed personal history here, but big network, best chance for local MLAT results)
 
 Should get you MLAT results on your local map if there are ModeS aircraft without ADS-B in your area and the coverage is sufficient.
