@@ -4,7 +4,7 @@
 
 ## Manual method
 
-### for the commands to change the gain for some common setups, see this page:
+### For the commands to change the gain for some common setups, see this page:
 
 [[How to set gain]]
 
