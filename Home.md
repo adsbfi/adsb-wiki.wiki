@@ -7,7 +7,7 @@ Welcome to adsb-wiki!
 
 * [[Optimizing gain]]
 
-* [[RTL-SDR Bias Tee]]
+* [[RTL‐SDR-Bias-Tee]]
 
 * [[Dual 1090 978 setup]]
 
