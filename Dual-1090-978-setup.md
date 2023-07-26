@@ -13,6 +13,7 @@ Unplug non 1090 SDRs and use this command:
 Unplug both SDRs, plug them back in again to make the system aware of the new serials.
 A reboot will not do that.
 
+
 ### Reconfigure readsb / dump1090-fa to use serial 1090
 
 - for readsb:
@@ -27,18 +28,6 @@ sudo systemctl restart dump1090-fa
 ```
 
 
-### Install dump978-fa
-
-```
-dpkg --print-architecture | grep -qs -e armhf && URL="https://flightaware.com/adsb/piaware/files/packages/pool/piaware/f/flightaware-apt-repository/flightaware-apt-repository_1.1_all.deb"
-wget -O /tmp/piaware-repo.deb "$URL"
-sudo dpkg -i piaware-repo.deb
-sudo apt update
-sudo apt install -y dump978-fa soapysdr-module-rtlsdr
-sudo sed -i -e 's/RECEIVER_OPTIONS.*/RECEIVER_OPTIONS="--sdr-gain 43.9 --sdr driver=rtlsdr,serial=978 --format CS8"/' /etc/default/dump978-fa
-sudo systemctl restart dump978-fa
-```
-
 ### Add UAT traffic to readsb / tar1090
 
 ```
@@ -46,7 +35,7 @@ sudo sed -i -e 's/NET_OPTIONS="--net /NET_OPTIONS="--net-connector 127.0.0.1,309
 ```
 
 As an alternative for combined 1090/978 traffic (only affects webinterface)
-https://github.com/wiedehopf/tar1090#configuration-optional
+https://github.com/adsbfi/tar1090#configuration-optional
 
 
 ### graphs1090
