@@ -60,4 +60,4 @@ So you increase/decrease gain step by step until the light blue line (weakest si
 That should typically give good reception while not overloading for close flights.
 
 Originally posted here:
-[Thoughts on optimzing gain (FA)](https://discussions.flightaware.com/t/thoughts-on-optimizing-gain/44482)
+[Thoughts on optimizing gain (FA)](https://discussions.flightaware.com/t/thoughts-on-optimizing-gain/44482)
