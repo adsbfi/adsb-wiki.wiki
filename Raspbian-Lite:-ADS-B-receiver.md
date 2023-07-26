@@ -47,8 +47,7 @@ To reduce disk writes to the SD card, it is advisable to remove rsyslog as it is
 - Script installation: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
 - Building from source: https://github.com/adsbfi/adsb-wiki/wiki/Building-readsb-from-source
 
-
-- Try a reboot if it's not working. There can be a permission issue with the SDR when librtlsdr is installed for the first time on the system.
+Try a reboot if it's not working. There can be permission issues with the SDR when librtlsdr is installed for the first time.
 
 ### 2.1 Set location
 
@@ -58,13 +57,17 @@ To reduce disk writes to the SD card, it is advisable to remove rsyslog as it is
 sudo readsb-set-location 50.12344 10.23429
 ```
 
-#### Airspy users only
+### 2.2 RTL-SDR v3 Bias Tee
 
-After installing the decoder of your choice, run airspy-conf: https://github.com/wiedehopf/airspy-conf#airspy-conf
+- If you need to enable the bias tee on RTL-SDR v3
+- https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
 
-#### RTL-SDR v3 Bias Tee
 
-If you need to enable the bias tee on RTL-SDR v3, try this: https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
+### 2.3 Airspy users only
+
+- Run airspy-conf after installing the decoder of your choice
+- https://github.com/wiedehopf/airspy-conf#airspy-conf
+
 
 ## 3. Tar1090, webinterface with many more features than the dump1090-fa/SkyView interface:
 
@@ -73,23 +76,27 @@ If you need to enable the bias tee on RTL-SDR v3, try this: https://github.com/w
 
 https://github.com/adsbfi/tar1090#tar1090
 
-## 4. Feed adsb.fi using your readsb / tar1090 based feeder
 
+## 4. Feed adsb.fi with your feeder (recommended)
+
+- https://adsb.fi
 - https://github.com/adsbfi/adsb-fi-scripts
 
 You should start seeing MLAT results on your local tar1090 if there are aircraft without ADS-B in your area and the coverage is sufficient.
 
 
-## 5. Automatic gain optimization (optional, highly recommended)
+## 5. Automatic gain optimization (optional, recommended)
 
 If you don't want to optimize gain manually, install this and it will slowly get to the right setting
 
 https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
 
+
 ## 6. 978 / UAT, used by some general aviation (optional, US only)
-For a dual 1090 / 978 systems
+For a dual 1090 / 978 system
 
 https://github.com/adsbfi/adsb-wiki/wiki/Dual-1090-978-setup
+
 
 ## 7. Graphs1090 for better statistics (optional)
 
@@ -102,7 +109,6 @@ Specify a network Beast receiver IP 127.0.0.1 port 30005 (beast protocol).
 Do not select DVB-T / USB / SDR input. It will interfere with the readsb decoder you already installed.
 
 In case something stops working, just rerun the install script for readsb. It fixes common configuration errors with other feed clients.
-
 
 ### 8.1 Feed Flightaware (optional)
 
@@ -189,6 +195,7 @@ sudo journalctl -u fr24feed --no-pager
 ```
 sudo systemctl disable --now fr24feed
 ```
+
 
 ## 9. Miscellaneous fixes and workarounds
 
