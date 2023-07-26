@@ -3,21 +3,17 @@ Welcome to adsb-wiki!
 
 * [[Raspbian Lite: ADS‐B receiver]] (main components can be used on any architecture, not only RPi)
 
-* [[wiedehopf's projects]]
-
 * [[Debug commands]]
-
-* [[Raspbian dropping off the network potential workaround]]
-
-* [[RTL Bias Tee]]
-
-* [[How to change gain]]
 
 * [[Optimizing gain]]
 
-* [[Useful items for purchase]]
+* [[RTL-SDR Bias Tee]]
 
-* [[Testing rtl-sdr USB receivers / DVB-T sticks]]
+* [[Dual 1090 978 setup]]
+
+* [[Raspbian dropping off the network potential workaround]]
+
+* [[Useful items for purchase]]
 
 * [Automatic-installation-for-readsb](https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb)
 
