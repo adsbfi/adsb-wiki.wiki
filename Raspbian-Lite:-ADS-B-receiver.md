@@ -5,6 +5,7 @@
 - If you don't have the required hardware yet have a look at this shopping list: https://github.com/adsbfi/adsb-wiki/wiki/adsb-receiver-shopping-list
 - Join our Discord community if you have any questions: https://discord.gg/jfVRF2XRwF
 
+
 ## 1. Write Raspberry Pi OS Lite / Raspbian Lite image to the SD card
 
 This guide also works with other Raspberry Pi OS images, but there is really no need for a full desktop interface.
@@ -28,17 +29,18 @@ Once the SD card is ready, get the Pi up and running:
 - https://www.raspberrypi.com/documentation/computers/remote-access.html#secure-shell-from-windows-10
 - https://www.raspberrypi.com/documentation/computers/remote-access.html#secure-shell-from-linux-or-mac-os
 
-All logs you need should be available via journalctl and are stored in memory / lost on reboot.To reduce disk writes to the SD card, it is advisable to remove rsyslog as it is not really needed:
+All logs you need should be available via journalctl and are stored in memory / lost on reboot. 
+To reduce disk writes to the SD card, it is advisable to remove rsyslog as it is not really needed:
 
  `sudo apt remove rsyslog -y`
 
 #### Using a different system like a laptop with Ubuntu or pi24 image
 
 - The imaging part, booting the system and connecting via SSH depends on the system
-- Most stuff mentioned here should work similar
 - Feeding sites besides adsb.fi using a laptop is more complicated and is not described here
 - graphs1090 and most other feeder utilities should work on all Debian based Linux systems (for example Ubuntu)
 - The scripts for installing readsb and feeding adsb.fi should work on CentOS as well
+
 
 ## 2. Decoder to talk to the SDR (readsb and dump1090 are commonly used decoders)
 
@@ -78,16 +80,23 @@ https://github.com/adsbfi/tar1090#tar1090
 You should start seeing MLAT results on your local tar1090 if there are aircraft without ADS-B in your area and the coverage is sufficient.
 
 
-## 5. Automatic gain optimization (optional, recommended)
+## 5. Automatic gain optimization (optional, highly recommended)
 
-If you don't want to optimize gain manually, install this and it will slowly get to the right setting:
+If you don't want to optimize gain manually, install this and it will slowly get to the right setting
+
 https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
 
-## 6. Graphs1090 for proper statistics (optional, recommended)
+## 6. 978 / UAT, used by some general aviation (optional, US only)
+For a dual 1090 / 978 systems
+
+https://github.com/adsbfi/adsb-wiki/wiki/Dual-1090-978-setup
+
+## 7. Graphs1090 for better statistics (optional)
 
 https://github.com/wiedehopf/graphs1090#graphs1090
 
-## 7. Other feed clients (optional)
+
+## 8. Other feed clients (optional)
 
 Specify a network Beast receiver IP 127.0.0.1 port 30005 (beast protocol).
 Do not select DVB-T / USB / SDR input. It will interfere with the readsb decoder you already installed.
@@ -95,7 +104,7 @@ Do not select DVB-T / USB / SDR input. It will interfere with the readsb decoder
 In case something stops working, just rerun the install script for readsb. It fixes common configuration errors with other feed clients.
 
 
-### 8. Feed Flightaware (optional)
+### 8.1 Feed Flightaware (optional)
 
 The steps below may look redundant, they are NOT. (there are issues with removing config files and them being not installed)
 Execute all of them!
@@ -119,11 +128,7 @@ If you're keen on keeping your stats, you'll need to use the feeder-id from the 
 
 Note that only armhf is supported by Flightaware. (Unsupported: aarch64, x86_64 (amd64) etc.)
 
-### 9. 978 / UAT (only used in the USA)
-For a dual 1090 / 978 system add this stuff:
-https://github.com/adsbfi/adsb-wiki/wiki/Dual-1090-978-setup
-
-### 10. Feed FR24 (optional)
+### 8.2 Feed FR24 (optional)
 
 - It is recommended to install and update FR24 without using their Debian package
 - fr24feed package autoupdate has broken receivers on multiple occasions in the past
@@ -185,21 +190,21 @@ sudo journalctl -u fr24feed --no-pager
 sudo systemctl disable --now fr24feed
 ```
 
+## 9. Miscellaneous fixes and workarounds
 
-### Potential workaround for losing network connectivity due to dhcpcd / Wi-Fi:
-* [[Raspbian dropping off the network potential workaround]]
+### 9.1 Potential workaround for losing network connectivity due to dhcpcd / Wi-Fi:
+- [[Raspbian dropping off the network potential workaround]]
 
-### Static IP address
-[[Static IP]]
+### 9.2 Static IP address
+- [[Static IP]]
 
-
-### Fix for Pihole websites not working:
+### 9.3 Fix for Pihole websites not working:
 ```
 echo 'server.modules += ("mod_alias")' | sudo tee /etc/lighttpd/external.conf
 sudo systemctl restart lighttpd
 ```
 
-### Disabling IPv6 (for IPv6 issues)
+### 9.4 Disabling IPv6 (for IPv6 issues)
 ```
 sudo tee /etc/sysctl.d/08-disable-ipv6.conf <<EOF
 # disable IPv6
