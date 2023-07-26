@@ -1,18 +1,4 @@
-### Posting logs on the flightaware forum:
-
-enclose any log or code you post in \`\`\`, like this:
-
-\`\`\`  
-text  
-text  
-text  
-\`\`\`  
-
-The correct symbol may not be on your keyboard, in that case you can copy the line below:
-
-\`\`\`
-
-### Restarting a service (lighttpd is uses as an example, just replace that with the service you want to restart0
+### Restarting a service (lighttpd is uses as an example, just replace that with the service you want to restart)
 ```
 sudo systemctl restart lighttpd
 ```
