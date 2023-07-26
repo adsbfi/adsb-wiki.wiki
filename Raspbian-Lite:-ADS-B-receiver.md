@@ -1,100 +1,99 @@
 **Most of this guide also works on other Debian / Ubuntu systems:**
 - Most feeds will work on any architecture 
-- FA / FR24 feed will only run on a Raspberry Pi (there are ways around this but this guide doesn't cover that)
-- If you're not using Raspbian but have installed Debian / Ubuntu, start with point 2 to install the decoder
-- If you don't have the required hardware yet have a look at this shopping list: https://github.com/wiedehopf/adsb-wiki/wiki/adsb-receiver-shopping-list
-- If you have questions see if anyone will answer on this discord: https://discord.gg/DxU4VG37JS
-- If you would rather use docker than shell scripts: https://sdr-enthusiasts.gitbook.io/ads-b/ /  https://discord.gg/sTf9uYF
+- FA / FR24 feed will only run on a Raspberry Pi (there are workarounds, but this guide does not cover that)
+- If you're not using Raspberry Pi OS but have installed Debian / Ubuntu, start with point 2 to install the decoder
+- If you don't have the required hardware yet have a look at this shopping list: https://github.com/adsbfi/adsb-wiki/wiki/adsb-receiver-shopping-list
+- Join our Discord community if you have any questions: https://discord.gg/jfVRF2XRwF
 
-## 1. Get Raspberry Pi OS Lite / Raspbian Lite and image to the sd-card
+## 1. Write Raspberry Pi OS Lite / Raspbian Lite image to the SD card
 
-This guide also works with other Raspbian images, but there is really no need for a graphical interface.
+This guide also works with other Raspberry Pi OS images, but there is really no need for a full desktop interface.
 
-Use the Raspberry Pi Imager to overwrite the sd-card with Raspbian Lite:
+Use the Raspberry Pi Imager to install Raspberry Pi OS Lite to the SD card:
 - https://www.raspberrypi.com/documentation/computers/getting-started.html#using-raspberry-pi-imager
-- Place the sd-card in your sd-card reader (probably needs the included micro-sd-card to sd-card adapter)
-- Configure WiFi if you want to use that
-- Add a user account / password
-- Enable SSH
-- Start the imaging process using the RPi imager or another image writing tool
+- Place the SD card in your SD card reader (use MicroSD to SD Card adapter if needed)
+- Run the Imager software
+- Select Raspberry Pi OS Lite under "Raspberry Pi OS (Other)"
+- Click the gear icon
+- Enable SSH access to manage your Pi over network
+- Add an user account and password
+- Configure Wi-Fi if you want to use that
+- Click save and choose your SD card as the storage
+- Start the write process
 
-Sd-card is ready, get the pi up and running:
-- Place the sd-card in the RPi, power up the system and wait 5 minutes
-- Find the IP address of the pi (https://www.raspberrypi.com/documentation/computers/remote-access.html#introduction-to-remote-access)
-- Connect using an SSH client and log in with user pi and password raspberry, see the following two links depending on your operating system:
+Once the SD card is ready, get the Pi up and running:
+- Place the SD card in the Pi, power up the system and wait few minutes for it to start up
+- Find the IP address of the Pi (https://www.raspberrypi.com/documentation/computers/remote-access.html#introduction-to-remote-access)
+- Connect using an SSH client and log in with the credentials configured above, see the following links depending on your operating system:
 - https://www.raspberrypi.com/documentation/computers/remote-access.html#secure-shell-from-windows-10
 - https://www.raspberrypi.com/documentation/computers/remote-access.html#secure-shell-from-linux-or-mac-os
 
-All logs you need should be available via journalctl and are stored in memory / lost on reboot.
-So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's not really needed:
+All logs you need should be available via journalctl and are stored in memory / lost on reboot.To reduce disk writes to the SD card, it is advisable to remove rsyslog as it is not really needed:
 
  `sudo apt remove rsyslog -y`
 
-#### Using a different system like a laptop with Ubuntu or an pi24 image
+#### Using a different system like a laptop with Ubuntu or pi24 image
 
-- The imaging part, booting the system and connecting via SSH is up to you in this case
+- The imaging part, booting the system and connecting via SSH depends on the system
 - Most stuff mentioned here should work similar
-- Feeding sites besides adsbexchange using a laptop is more complicated and can't be described here
-- graphs1090 and all the other utilities maintained by wiedehopf should work on all Debian based Linux systems
-- if you run a non Debian based Linux, some stuff probably won't work, the scripts for installing readsb and feeding adsbexchange should work on CentOS as well
+- Feeding sites besides adsb.fi using a laptop is more complicated and is not described here
+- graphs1090 and most other feeder utilities should work on all Debian based Linux systems (for example Ubuntu)
+- The scripts for installing readsb and feeding adsb.fi should work on CentOS as well
 
-## 2. Decoder to talk to the SDR (dump1090, readsb are ADS-B decoders)
+## 2. Decoder to talk to the SDR (readsb and dump1090 are commonly used decoders)
 
-- https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
-- somewhat manual instead of script: https://github.com/wiedehopf/adsb-wiki/wiki/Building-readsb-from-source
+- Script installation: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
+- Building from source: https://github.com/adsbfi/adsb-wiki/wiki/Building-readsb-from-source
 
 
-- ISSUES? Try a reboot and try again if it's not working. (there can be permission issue with the SDR when librtlsdr was installed the first time on the system)
+- Try a reboot if it's not working. There can be a permission issue with the SDR when librtlsdr is installed for the first time on the system.
 
 ### 2.1 Set location
 
-- For the local map and the graphs to have all functions it's important to set the location as described in whichever decoder you're using
-- After the automatic install of readsb you can use:
+- To ensure the local map and graphs have all functions, it is important to set the location as described in the decoder you are using
+- After the script installation of readsb you can use:
 ```
 sudo readsb-set-location 50.12344 10.23429
 ```
 
-#### Airspy users ONLY
+#### Airspy users only
 
 After installing the decoder of your choice, run airspy-conf: https://github.com/wiedehopf/airspy-conf#airspy-conf
 
-#### rtl-sdr v3 bias-t biastee
+#### RTL-SDR v3 Bias Tee
 
-If you need to enable the bias-t on the rtl-sdr v3 SDR, try this: https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
+If you need to enable the bias tee on RTL-SDR v3, try this: https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
 
 ## 3. Tar1090, webinterface with many more features than the dump1090-fa/SkyView interface:
 
-- requires decoder readsb or dump1090-fa
-- automatically installed with the readsb install script linked above
-- check out this cool feature of tar1090: https://github.com/wiedehopf/tar1090#heywhatsthatcom-range-outline
+- Requires decoder like readsb or dump1090-fa
+- Automatically installed with the readsb install script linked above
 
-https://github.com/wiedehopf/tar1090#tar1090
+https://github.com/adsbfi/tar1090#tar1090
 
-## 4. Feed sites of your choice using tar1090 / readsb global interface developed mostly by the author of this howto (recommended :) )
+## 4. Feed adsb.fi using your readsb / tar1090 based feeder
 
-- https://globe.adsb.lol/ https://github.com/adsblol/feed#bare-metal-install (don't do the docker stuff unless you're into that)
-- https://globe.adsbexchange.com/ https://github.com/ADSBexchange/feedclient (some mixed personal history here, but big network, best chance for local MLAT results)
+- https://github.com/adsbfi/adsb-fi-scripts
 
-Should get you MLAT results on your local map if there are ModeS aircraft without ADS-B in your area and the coverage is sufficient.
+You should start seeing MLAT results on your local tar1090 if there are aircraft without ADS-B in your area and the coverage is sufficient.
 
 
-## 5. Automatic gain optimization (optional, highly recommended)
+## 5. Automatic gain optimization (optional, recommended)
 
 If you don't want to optimize gain manually, install this and it will slowly get to the right setting:
 https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
 
-## 6. Graphs1090: Get some proper statistics (optional)
+## 6. Graphs1090 for proper statistics (optional, recommended)
 
 https://github.com/wiedehopf/graphs1090#graphs1090
 
 ## 7. Other feed clients (optional)
 
-When asked, specify a network Beast receiver IP 127.0.0.1 port 30005 (beast protocol).
-Specifying DVB-T will interfere with the decoder you already installed.
+Specify a network Beast receiver IP 127.0.0.1 port 30005 (beast protocol).
+Do not select DVB-T / USB / SDR input. It will interfere with the readsb decoder you already installed.
 
-In case one of the feed clients (RB24, FR24) screws with your decoder, use the Automatic install script for the decoder again, it usually fixes your configuration for you.
+In case something stops working, just rerun the install script for readsb. It fixes common configuration errors with other feed clients.
 
-The planefinder feed client usually doesn't interfere, same as always: don't install an extra dump1090, you already have a decoder.
 
 ### 8. Feed Flightaware (optional)
 
@@ -116,31 +115,32 @@ Once you are receiving aircraft on your local map for a couple of minutes, you c
 
 See also: https://flightaware.com/adsb/piaware/install
 
-If you're keen on keeping your stats, you'll have to use the feeder-id from the stats page you want to keep and configure piaware to use that id: https://discussions.flightaware.com/t/for-beginners-how-to-get-back-existing-station-number-in-a-fresh-install/30981/
+If you're keen on keeping your stats, you'll need to use the feeder-id from the stats page you wish to retain and configure piaware to use that ID: https://discussions.flightaware.com/t/for-beginners-how-to-get-back-existing-station-number-in-a-fresh-install/30981/
 
-Note that anything but armhf is not supported by flightaware. (Unsupported: aarch64, x86_64 (amd64) .....)
+Note that only armhf is supported by Flightaware. (Unsupported: aarch64, x86_64 (amd64) etc.)
 
 ### 9. 978 / UAT (only used in the USA)
 For a dual 1090 / 978 system add this stuff:
-https://github.com/wiedehopf/adsb-wiki/wiki/Dual-1090-978-setup
+https://github.com/adsbfi/adsb-wiki/wiki/Dual-1090-978-setup
 
 ### 10. Feed FR24 (optional)
 
-- I'd recommend installing / updating fr24 like this without using their debian package:
-- (fr24feed package autoupdate has broken receivers on multiple occasions in the past, my install script only uses the binary from them and removes the autoupdater and scripting that is not necessary if you run a standalone decoder)
-- FR24 MLAT doesn't work on the raspberry pi, they recommend disabling it
+- It is recommended to install and update FR24 without using their Debian package
+- fr24feed package autoupdate has broken receivers on multiple occasions in the past
+- This install script only utilizes the binary from them and removes the auto updater and unnecessary scripts, which are not required when running standalone / readsb decoder.
+- FR24 MLAT does not work on Raspberry Pi, they recommend disabling it
 ```
 sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/fr24-nopackage.sh)"
 ```
 
-Note that anything but armhf is not supported by fr24. (Unsupported: aarch64, x86_64 (amd64) .....)
+Note that only armhf is supported by FR24. (Unsupported: aarch64, x86_64 (amd64) etc.)
 
-- Configuration using this command (not necessary when updating):
+- Configuration can be done using this command (not necessary when updating).
 ```
 sudo fr24feed --signup; sudo systemctl restart fr24feed
 ```
 
-- Choose settings as follows (if not mentioned, it's up to you to decide)
+- Choose the following options (for others it is up to you to decide)
 ```
 Would you like to use autoconfig $:
 no
@@ -150,11 +150,11 @@ no
 
 Step 4.1 - Receiver selection:
 Enter your receiver type (1-7)$:
-4 (ModeS Beast ... yes really, no it doesn't matter what receiver you're actually running, this means a beast protocol connection to readsb, the decoder at the top of this guide)
+4 ModeS Beast (USB/Network)
 
 Step 4.2 - Please select connection type:
 Enter your connection type (1-2)$:
-1 (Network ... yes really, it will connect to the decoder at the top of this guide using local loopback)
+1 (Network)
 
 Step 4.3A - Please enter your receiver's IP address/hostname (127.0.0.1 is correct for everyone, means same computer)
 127.0.0.1
@@ -172,7 +172,7 @@ Step 6 - Please select desired logfile mode:
 0
 
 ```
-- If your tar1090 / dump1090-fa map is no longer working, you've done the configuration wrong, the easiest way to fix this is run one of the automatic scripts further up on this page to install readsb / dump1090-fa, they will fix up the configuration.
+- If your tar1090 / dump1090-fa map is no longer working, it's likely due to a configuration error. The easiest way to fix this is by running the automatic installation script mentioned earlier on this page to install readsb. These scripts will help fix the configuration.
 
 - Check status / logs:
 ```
@@ -185,23 +185,15 @@ sudo journalctl -u fr24feed --no-pager
 sudo systemctl disable --now fr24feed
 ```
 
-### 11. Other feed clients
 
-If you're gonna install any other feed clients, NEVER select DVB-T / USB / SDR input.
-Your SDR is already being used by readsb, the decoder, it can't be used by some other software at the same time.
-Instead configure a 'network mode' or 'network input' and point them at 127.0.0.1:30005 (host 127.0.0.1 is the address for the current computer, 30005 is the port for the beast protocol, if the feed client needs AVR use port 30002 instead).
-
-In case anything stops working, just rerun the install for the readsb decoder, i've designed the install script to fix common configuration errors with other feed clients.
-
-
-### Potential workaround losing network connectivity due to dhcpcd / wifi fix:
+### Potential workaround for losing network connectivity due to dhcpcd / Wi-Fi:
 * [[Raspbian dropping off the network potential workaround]]
 
 ### Static IP address
 [[Static IP]]
 
 
-### Pihole websites not working, fix:
+### Fix for Pihole websites not working:
 ```
 echo 'server.modules += ("mod_alias")' | sudo tee /etc/lighttpd/external.conf
 sudo systemctl restart lighttpd
