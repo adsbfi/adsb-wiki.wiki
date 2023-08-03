@@ -1,17 +1,16 @@
-### Assign a serial to the SDRs
+### Setup SDR serials
 
 ```
 sudo apt install rtl-sdr
 ```
 
-Unplug non 978 SDRs and use this command:
+Unplug 1090 SDR and run command
 ```sudo rtl_eeprom -s 978```
 
-Unplug non 1090 SDRs and use this command:
+Unplug 978 SDR and run command
 ```sudo rtl_eeprom -s 1090```
 
-Unplug both SDRs, plug them back in again to make the system aware of the new serials.
-A reboot will not do that.
+Unplug both SDRs and plug them back in for the system to use the new serials.
 
 
 ### Reconfigure readsb / dump1090-fa to use serial 1090
@@ -19,11 +18,13 @@ A reboot will not do that.
 - for readsb:
 ```
 sudo sed -i -e 's/--device 0/--device 1090/' /etc/default/readsb
+
 sudo systemctl restart readsb
 ```
 - for dump1090-fa:
 ```
 sudo sed -i -e 's/--device 0/--device 1090/' /etc/default/dump1090-fa
+
 sudo systemctl restart dump1090-fa
 ```
 
@@ -34,15 +35,12 @@ sudo systemctl restart dump1090-fa
 sudo sed -i -e 's/NET_OPTIONS="--net /NET_OPTIONS="--net-connector 127.0.0.1,30978,uat_in --net/' /etc/default/readsb
 ```
 
-As an alternative for combined 1090/978 traffic (only affects webinterface)
-https://github.com/adsbfi/tar1090#configuration-optional
 
+### Add location for UAT range in graphs1090
 
-### graphs1090
+Set your coordinates in skyaware978 config
+sudo nano /etc/default/skyaware978 
 
-graphs1090 should add 4 978 graphs at the bottom of the page:
-https://github.com/wiedehopf/graphs1090#graphs1090
+e.g. NET_OPTIONS="--connect localhost:30978 --reconnect-interval 30 --lat 39.1085 --lon -76.7713"
 
-You'll need to set the location in /etc/default/skyaware978 so that the range graph works (--lat 50.1234 --lon 20.4567)
-
-If the graphs don't show, try rerunning the graphs1090 install (no uninstall necessary).
+If UAT graphs are not appearing, try re-running the graphs1090 install script.
