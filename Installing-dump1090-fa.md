@@ -1,4 +1,4 @@
-- Alternative to manual installation: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
+- Alternative to manual installation: https://github.com/adsbfi/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 - Manual installation and configuring location is explained on this page.
 
 - skip to "dump1090-fa package installation" if you don't use FR24
