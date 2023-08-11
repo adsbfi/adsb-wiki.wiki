@@ -3,7 +3,7 @@ Simple installer for vdlm2dec including a service that feeds acars.io
 
 ### Install
 ```
-wget -nv -O /tmp/vdlm2dec-install.sh https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/vdlm2dec/install.sh
+wget -nv -O /tmp/vdlm2dec-install.sh https://raw.githubusercontent.com/adsbfi/adsb-scripts/master/vdlm2dec/install.sh
 sudo bash /tmp/vdlm2dec-install.sh
 sudo reboot
 ```
@@ -27,6 +27,6 @@ sudo journalctl -ef -u vdlm2dec
 
 ### Removal
 ```
-wget -q -O /tmp/vdlm2dec-remove.sh https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/vdlm2dec/remove.sh
+wget -q -O /tmp/vdlm2dec-remove.sh https://raw.githubusercontent.com/adsbfi/adsb-scripts/master/vdlm2dec/remove.sh
 sudo bash /tmp/vdlm2dec-remove.sh
 ```
