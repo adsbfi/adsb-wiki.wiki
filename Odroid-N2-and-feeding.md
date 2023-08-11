@@ -30,8 +30,8 @@ If it doesn't work, do this: [[Building dump1090-fa from source]]
 
 ## Installing airspy_adsb
 
-To install airspy_adsb, use my script:
-https://github.com/wiedehopf/airspy-conf#airspy-conf
+To install airspy_adsb, use script:
+https://github.com/adsbfi/airspy-conf#airspy-conf
 (requires dump1090-fa to be already installed)
 
 ## Installing piaware (optional):
