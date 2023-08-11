@@ -44,7 +44,7 @@ To reduce disk writes to the SD card, it is advisable to remove rsyslog as it is
 
 ## 2. Decoder to talk to the SDR (readsb and dump1090 are commonly used decoders)
 
-- Script installation: https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
+- Script installation: https://github.com/adsbfi/adsb-scripts/wiki/Automatic-installation-for-readsb
 - Building from source: https://github.com/adsbfi/adsb-wiki/wiki/Building-readsb-from-source
 
 Try a reboot if it's not working. There can be permission issues with the SDR when librtlsdr is installed for the first time.
@@ -60,13 +60,13 @@ sudo readsb-set-location 50.12344 10.23429
 ### 2.2 RTL-SDR v3 Bias Tee
 
 - If you need to enable the bias tee on RTL-SDR v3
-- https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee
+- https://github.com/adsbfi/adsb-wiki/wiki/RTL%E2%80%90SDR-Bias-Tee
 
 
 ### 2.3 Airspy users only
 
 - Run airspy-conf after installing the decoder of your choice
-- https://github.com/wiedehopf/airspy-conf#airspy-conf
+- https://github.com/adsbfi/airspy-conf#airspy-conf
 
 
 ## 3. Tar1090, webinterface with many more features than the dump1090-fa/SkyView interface:
@@ -89,7 +89,7 @@ You should start seeing MLAT results on your local tar1090 if there are aircraft
 
 If you don't want to optimize gain manually, install this and it will slowly get to the right setting
 
-https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
+https://github.com/adsbfi/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa
 
 
 ## 6. 978 / UAT, used by some general aviation (optional, US only)
@@ -100,7 +100,7 @@ https://github.com/adsbfi/adsb-wiki/wiki/Dual-1090-978-setup
 
 ## 7. Graphs1090 for better statistics (optional)
 
-https://github.com/wiedehopf/graphs1090#graphs1090
+https://github.com/adsbfi/graphs1090#graphs1090
 
 
 ## 8. Other feed clients (optional)
@@ -141,7 +141,7 @@ Note that only armhf is supported by Flightaware. (Unsupported: aarch64, x86_64 
 - This install script only utilizes the binary from them and removes the auto updater and unnecessary scripts, which are not required when running standalone / readsb decoder.
 - FR24 MLAT does not work on Raspberry Pi, they recommend disabling it
 ```
-sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/fr24-nopackage.sh)"
+sudo bash -c "$(wget -O - https://github.com/adsbfi/adsb-scripts/raw/master/fr24-nopackage.sh)"
 ```
 
 Note that only armhf is supported by FR24. (Unsupported: aarch64, x86_64 (amd64) etc.)
