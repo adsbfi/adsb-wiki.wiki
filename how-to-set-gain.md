@@ -1,8 +1,8 @@
 # How to set gain for ADS-B
 
 ## Automatic install scripts for readsb / dump1090-fa, see the respective pages for those scripts:
-- https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb
-- https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
+- https://github.com/adsbfi/adsb-scripts/wiki/Automatic-installation-for-readsb
+- https://github.com/adsbfi/adsb-scripts/wiki/Automatic-installation-for-dump1090-fa
 
 ## readsb install
 
