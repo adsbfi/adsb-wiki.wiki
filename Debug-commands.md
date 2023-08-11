@@ -33,13 +33,13 @@ sudo journalctl --no-pager -u dump978-fa
 ### Test the rtl-sdr receiver
 
 ```
-sudo bash -c "$(wget -nv -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/rtl_test.sh)"
+sudo bash -c "$(wget -nv -O - https://raw.githubusercontent.com/adsbfi/adsb-scripts/master/rtl_test.sh)"
 ```
 
 ### Undervoltage
 ```
 sudo dmesg --ctime | grep voltage
-bash -c "$(wget -nv -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/throttled.sh)"
+bash -c "$(wget -nv -O - https://raw.githubusercontent.com/adsbfi/adsb-scripts/master/throttled.sh)"
 ```
 
 ### graphs1090
