@@ -9,7 +9,7 @@ USER="--user 5h4d0wM4st3r"
 # altitude above sea level: 123m / 404ft (or without units in meters, only option for negative altitudes above sea level)
 LOCATION="--lat 54.12345 --lon 12.12345 --alt 123"
 INPUT="--input-type dump1090 --input-connect localhost:30005"
-NET="--server feed.adsbexchange.com:31090 --no-udp"
+NET="--server feed.adsb.fi:31090 --no-udp"
 RESULTS="--results beast,connect,localhost:30104"
 ```
 
