@@ -3,12 +3,12 @@
 
 Enable bias-tee while readsb/dump1090-fa service is running:
 ```
-curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/biastee-enable.sh | sudo bash
+curl https://raw.githubusercontent.com/adsbfi/adsb-scripts/master/biastee-enable.sh | sudo bash
 ```
 
 Disable the automatic biastee enabling done by the script above:
 ```
-curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/biastee-disable.sh | sudo bash
+curl https://raw.githubusercontent.com/adsbfi/adsb-scripts/master/biastee-disable.sh | sudo bash
 ```
 
 The scripts roughly follow the method outlined here:
@@ -18,10 +18,10 @@ The scripts roughly follow the method outlined here:
 
 Enable bias-tee while dump978-fa service is running:
 ```
-curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/biastee-enable-978.sh | sudo bash
+curl https://raw.githubusercontent.com/adsbfi/adsb-scripts/master/biastee-enable-978.sh | sudo bash
 ```
 
 Disable the automatic biastee enabling done by the script above:
 ```
-curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/biastee-disable-978.sh | sudo bash
+curl https://raw.githubusercontent.com/adsbfi/adsb-scripts/master/biastee-disable-978.sh | sudo bash
 ```
