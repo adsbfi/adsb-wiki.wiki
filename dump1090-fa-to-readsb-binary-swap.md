@@ -11,5 +11,5 @@ sudo apt install --reinstall dump1090-fa
 ## Install
 
 ```
-wget -nv -O - https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/readsb-replace-dump1090-fa.sh | sudo bash
+wget -nv -O - https://raw.githubusercontent.com/adsbfi/adsb-scripts/master/readsb-replace-dump1090-fa.sh | sudo bash
 ```
