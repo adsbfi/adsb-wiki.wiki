@@ -1,5 +1,5 @@
 ```
-sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/wiedehopf/adsb-wiki/master/rtl_test.sh)"
+sudo bash -c "$(wget -q -O - https://raw.githubusercontent.com/adsbfi/adsb-scripts/main/rtl_test.sh)"
 ```
 
 If you are having problems claiming the device, try blacklisting the kernel drivers:
