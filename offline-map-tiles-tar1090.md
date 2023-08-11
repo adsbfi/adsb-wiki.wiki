@@ -14,6 +14,6 @@ curl https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/osm_tiles_o
 ## Finish tar1090 integration
 
 Even with already installed tar1090, run the install / update script for tar1090, it will autodetect the tiles installed above:
-https://github.com/wiedehopf/tar1090#installation
+https://github.com/adsbfi/tar1090#installation
 
 You should now have an offline map layer available using the map layer selection menu (top right of the map).
