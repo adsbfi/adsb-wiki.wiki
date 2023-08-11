@@ -10,12 +10,12 @@ sudo apt install --no-install-recommends --no-install-suggests -y \
     libncurses5-dev zlib1g-dev zlib1g
 ```
 
-## Compile and install readsb (wiedehopf fork)
+## Compile and install readsb
 
 ```
 cd /tmp
 rm /tmp/readsb -rf
-git clone --depth 1 https://github.com/wiedehopf/readsb.git -b stale
+git clone --depth 1 https://github.com/adsbfi/readsb.git -b stale
 cd readsb
 rm -f ../readsb_*.deb
 export DEB_BUILD_OPTIONS=noddebs
@@ -27,7 +27,7 @@ If you haven't used other rtl-sdr software on the system before, a reboot will b
 
 ### Use tar1090 as a webinterface
 
-https://github.com/wiedehopf/tar1090#tar1090
+https://github.com/adsbfi/tar1090#tar1090
 Will be available at http://192.168.XX.YY/tar1090
 
 ### configuration:
@@ -63,7 +63,7 @@ sudo apt remove debhelper libusb-1.0-0-dev librtlsdr-dev pkg-config dh-systemd l
 ### For problems detaching the kernel driver: install the rtl-sdr udev rules
 
 ```
-wget -O /tmp/rtl-sdr.rules https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/osmocom-rtl-sdr.rules
+wget -O /tmp/rtl-sdr.rules https://raw.githubusercontent.com/adsbfi/adsb-scripts/master/osmocom-rtl-sdr.rules
 sudo cp /tmp/rtl-sdr.rules /etc/udev/rules.d/
 sudo udevadm control --reload-rules
 ```
@@ -71,7 +71,7 @@ sudo udevadm control --reload-rules
 ### Update the binary using the dev branch assuming you already have the package installed:
 ```
 cd /tmp && rm /tmp/readsb -rf
-git clone --depth 1 https://github.com/wiedehopf/readsb.git -b dev
+git clone --depth 1 https://github.com/adsbfi/readsb.git -b dev
 cd readsb && make -j3 RTLSDR=yes
 sudo cp -f readsb /usr/bin/readsb
 sudo cp -f viewadsb /usr/bin/viewadsb
