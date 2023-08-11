@@ -1,6 +1,6 @@
 ## Automatic method
 
-[Automatic gain optimization](https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa)
+[Automatic gain optimization](https://github.com/adsbfi/adsb-scripts/wiki/Automatic-gain-optimization-for-readsb-and-dump1090-fa)
 
 ## Manual method
 
@@ -54,7 +54,7 @@ If most planes are far away and flying high and every few days a helicopter flie
 After you are done you can check back after a day or two to get a more precise percentage again using the command. The percentage is only reset when dump1090 is restarted.
 
 ### Another approach is to adjust the weakest signal to be from -30 to -34
-For that it's best to use graphs1090: https://github.com/wiedehopf/graphs1090#graphs1090
+For that it's best to use graphs1090: https://github.com/adsbfi/graphs1090#graphs1090
 Note that -30 is less than -20 when looking at RSSI (https://en.wikipedia.org/wiki/Negative_number#The_number_line)
 So you increase/decrease gain step by step until the light blue line (weakest signal) is in the range of -30 to -34.
 That should typically give good reception while not overloading for close flights.
