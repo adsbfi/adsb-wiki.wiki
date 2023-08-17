@@ -1,7 +1,7 @@
 Welcome to adsb-wiki!
 
 
-* [[Raspbian Lite: ADS‐B receiver]] (main components can be used on any architecture, not only RPi)
+* [[Raspbian Lite ADS‐B receiver]] (main components can be used on any architecture, not only RPi)
 
 * [[Debug commands]]
 
