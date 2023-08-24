@@ -15,10 +15,10 @@ Welcome to adsb-wiki!
 
 * [[Useful items for purchase]]
 
-* [Automatic-installation-for-readsb](https://github.com/wiedehopf/adsb-scripts/wiki/Automatic-installation-for-readsb)
+* [Automatic-installation-for-readsb](https://github.com/adsbfi/adsb-scripts/wiki/Automatic-installation-for-readsb)
 
 * [[Building-readsb-from-source]]
 
-* https://github.com/wiedehopf/adsb-scripts/wiki/
+* https://github.com/adsbfi/adsb-scripts/wiki/
 
 * See the sidebar on the right for other stuff
